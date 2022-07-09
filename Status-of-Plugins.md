@@ -25,6 +25,6 @@ ok with default settings
 ## fabrikcron system plugin
 seems to be ok
 ## email
-working: sending a mail per list row
-
+working: sending a mail per list row with placeholders
+not working: https://github.com/joomlahenk/fabrik/issues/53 (not keeping list selection, logging fails if no mail sent)
 # Content plugin
