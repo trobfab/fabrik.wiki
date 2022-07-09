@@ -26,5 +26,5 @@ ok with default settings
 seems to be ok
 ## email
 working: sending a mail per list row with placeholders
-not working: https://github.com/joomlahenk/fabrik/issues/53 (not keeping list selection, logging fails if no mail sent)
+not working: https://github.com/joomlahenk/fabrik/issues/53 (not keeping list selection, it's a general issue, all cron plugins)
 # Content plugin
