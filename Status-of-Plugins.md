@@ -1,0 +1,30 @@
+A list of tested plugins, working/not working (link to issues)
+Parts which are not mentioned are not tested.
+Work in progress...
+
+# Element plugins
+## internal id
+ok
+## field
+ok
+## calc
+working: code, placeholders, ajax calc
+## dbjoin
+working: data-where with placeholders and ajax-update
+## textarea
+ok without WYSIWIG and default settings
+not working: WYSIWYG, https://github.com/joomlahenk/fabrik/issues/47
+# Validation plugins
+## not empty
+ok with default settings
+## php
+ok with default settings
+# Form plugins
+# List plugins
+# Cron plugins
+## fabrikcron system plugin
+seems to be ok
+## email
+working: sending a mail per list row
+
+# Content plugin
