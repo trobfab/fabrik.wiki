@@ -10,7 +10,8 @@ ok
 ## calc
 working: code, placeholders, ajax calc
 ## dbjoin
-working: data-where with placeholders and ajax-update
+working: data-where with placeholders and ajax-update, (render dropdown + radio)
+not working: frontend add/select (JS?)
 ## textarea
 ok without WYSIWIG and default settings
 not working: WYSIWYG, https://github.com/joomlahenk/fabrik/issues/47
