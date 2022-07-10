@@ -14,6 +14,8 @@ working: data-where with placeholders and ajax-update
 ## textarea
 ok without WYSIWIG and default settings
 not working: WYSIWYG, https://github.com/joomlahenk/fabrik/issues/47
+## checkbox
+working: suboptions, eval populate, frontend add (with/without save additions)
 # Validation plugins
 ## not empty
 ok with default settings
