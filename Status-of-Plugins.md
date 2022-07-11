@@ -5,12 +5,14 @@ Work in progress...
 # Element plugins
 ## internal id
 ok
+## jdate
+ok
 ## field
 ok
 ## calc
 working: code, placeholders, ajax calc
 ## dbjoin
-working: data-where with placeholders and ajax-update, (render dropdown + radio)
+working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly)
 not working: frontend add/select (JS?)
 ## textarea
 ok without WYSIWIG and default settings
