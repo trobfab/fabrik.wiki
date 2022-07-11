@@ -18,6 +18,8 @@ The system then proceeds to build the package by zipping each of the components,
 
 After installing the production package you can install the individual plugins from the sink package as you need them. You will find these packages in fabrik_build/output/pkg_fabrik_sink/packages.
 
-As we are in test mode an even more limited number of plugins are being included in the production package. The list of these can be found in fabrik_build/build-config.js file under the section corePackageFiles. If you wish another plgin to be included in the core package move it from the commented section to the list above so it is not commented out, then run your build.
+As we are in test mode an even more limited number of plugins are being included in the production package. The list of these can be found in fabrik_build/build-config.js file under the section corePackageFiles. If you wish another plugin to be included in the core package move it from the commented section to the list above so it is not commented out, then run your build.
+
+Also note: If you add plugins to the package you will need to update administrator/components/com_fabrik/pgk_fabrik.xml to install the package during the installations.
 
 After you have completed the build you will done one of 2 things. Either reset your branch to remove all the changes to the files (release etc) or you will commit all these changes so that the new release is in the files in git. For now until the package is ready for prime time we should reset the branch to drop all of these changes. This is whay above I noted you should start in the branch with no changed files, otherwise you will lose these changed when you reset.
