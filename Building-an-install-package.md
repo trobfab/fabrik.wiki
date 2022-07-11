@@ -1,6 +1,7 @@
 In order to build the install package you will need to install Grunt on your system which requires node.js. Instructions for installation are:
 
 Windows: https://www.how2shout.com/how-to/install-grunt-windows-10-8-7.html (I have not tried this)
+
 Ubuntu: https://www.tutorialspoint.com/how-to-install-grunt-on-ubuntu
 
 Once it is installed you can run grunt from the command line in the root directory of your local fabrik repo. Before you run Grunt however make sure the branch you are on has no outstanding changes that have not been committed. The grunt process modifies your repo files with the release number etc which would normally be checked in as part of the release. As we are not ready to make a release you will want to drop al those changes rather than check them in.
