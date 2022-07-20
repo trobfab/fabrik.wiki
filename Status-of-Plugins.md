@@ -12,8 +12,7 @@ ok
 ## calc
 working: code, placeholders, ajax calc
 ## dbjoin
-working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly)
-not working: frontend add/select (JS?)
+working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 ## textarea
 ok without WYSIWIG and default settings
 not working: WYSIWYG, https://github.com/joomlahenk/fabrik/issues/47
@@ -25,7 +24,13 @@ ok with default settings
 ## php
 ok with default settings
 # Form plugins
+working with default settings
+## php (onLoad, onBefore)
+## redirect
 # List plugins
+working with default settings
+## php
+## update_col
 # Cron plugins
 ## fabrikcron system plugin
 seems to be ok
