@@ -30,6 +30,9 @@ working with default settings
 working with default settings
 ## php
 ## update_col
+# Visualization plugins
+## Fullcalendar
+## Googlemaps
 # Cron plugins
 ## fabrikcron system plugin
 seems to be ok
