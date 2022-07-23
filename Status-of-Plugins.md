@@ -14,7 +14,7 @@ working: code, placeholders, ajax calc
 ## dbjoin
 working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 ## textarea
-ok without WYSIWIG and default settings
+ok, including WYSIWYG
 ## checkbox
 working: suboptions, eval populate, frontend add (with/without save additions)
 # Validation plugins
@@ -35,5 +35,6 @@ working with default settings
 seems to be ok
 ## email
 working: sending a mail per list row with placeholders;
-not working: https://github.com/joomlahenk/fabrik/issues/53 (not keeping list selection, it's a general issue, all cron plugins)
+## php
 # Content plugin
+seems to be ok
