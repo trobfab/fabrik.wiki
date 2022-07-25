@@ -26,6 +26,7 @@ ok with default settings
 working with default settings
 ## php (onLoad, onBefore)
 ## redirect
+## email (incl. PDF attachment, send to group)
 # List plugins
 working with default settings
 ## php
