@@ -2,4 +2,4 @@ This shall just be a repository of things that users should check before they do
 
 Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4) . As long as you are J3.10+ you must make these adjustments prior to upgrading to J4.
 
-Element advanced php code needs to have proper namespace use statements such as use Joomla\CMS\Factory; There is **no guarantee** any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1.
+Element advanced php code needs to have proper namespace use statements such as use Joomla\CMS\Factory; There is **no guarantee** any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on **php 8.1**.
