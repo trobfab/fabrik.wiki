@@ -3,7 +3,7 @@
 </head>
 
 <body>
-
+A list of tested plugins, working/not working.
 
 In Fabrik4? | Plugin | Priority | Working | Issue | Description
 -- | -- | -- | -- | -- | --
