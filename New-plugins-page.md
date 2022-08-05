@@ -8,7 +8,7 @@
 In Fabrik4? | Plugin | Priority | Working | Issue | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
-Yes | content |   |   |   |  
+Yes | content |   | OK  |   | seems to be ok 
   | **Cron:** |   |   |   |  
 Yes | email |   |   |   |  
   | gcalsync |   |   |   |  
