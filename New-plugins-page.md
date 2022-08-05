@@ -25,7 +25,7 @@ Yes | button |   |   |   |  
 Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown |   |   |   |  
-Yes | checkbox |   |   |   |  
+Yes | checkbox |   | OK  |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker |   |   |   |  
 Yes | count |   |   |   |  
 Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
@@ -133,9 +133,9 @@ Yes | isiban |   |   |   |  
 Yes | isnot |   |   |   |  
 Yes | isnumeric |   |   |   |  
 Yes | isuniquevalue |   |   |   |  
-Yes | notempty |   |   |   |  
+Yes | notempty |   | OK  |   |  ok with default settings
   | openprovider |   |   |   |  
-Yes | php |   |   |   |  
+Yes | php |   | OK  |   |  ok with default settings
 Yes | regex |   |   |   |  
 Yes | specialchars |   |   |   |  
 Yes | userexists |   |   |   |  
