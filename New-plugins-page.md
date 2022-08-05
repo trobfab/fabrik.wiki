@@ -75,7 +75,7 @@ Yes | autofill |   |   |   |  
 Yes | comment |   |   |   |  
 Yes | confirmation |   |   |   |  
 Yes | consent |   |   |   |  
-Yes | email |   |   |   |  
+Yes | email |   |   |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
   | ftp |   |   |   |  
   | j2store |   |   |   |  
@@ -90,7 +90,7 @@ Yes | log |   |   |   |  
 Yes | notification |   |   |   |  
 Yes | paginate |   |   |   |  
   | paypal |   |   |   |  
-Yes | php |   |   |   |  
+Yes | php |   | OK  |   | (onLoad, onBefore) working with default settings
 Yes | receipt |   |   |   |  
 Yes | redirect |   |   |   |  
   | rest |   |   |   |  
@@ -115,7 +115,7 @@ Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
 Yes | lockrow |   |   |   |  
 Yes | order |   |   |   |  
-Yes | php |   |   |   |  
+Yes | php |   | OK  |   | working with default settings 
 Yes | php_events |   |   |   |  
 Yes | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
