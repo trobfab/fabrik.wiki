@@ -16,7 +16,6 @@ Yes | email |   |   |   |  
   | gmail |   |   |   |  
   | importcsv |   |   |   |  
   | notification |   |   |   |  
-  | notification\models |   |   |   |  
 Yes | php |   |   |   |  
   | **Element:** |   |   |   |  
   | access |   |   |   |  
