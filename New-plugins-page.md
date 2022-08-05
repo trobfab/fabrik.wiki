@@ -22,28 +22,28 @@ Yes | php |   |   |   |  
   | attending |   |   |   |  
 Yes | birthday |   |   |   |  
 Yes | button |   |   |   |  
-Yes | calc |   |   |   |  
+Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown |   |   |   |  
 Yes | checkbox |   |   |   |  
 Yes | colourpicker |   |   |   |  
 Yes | count |   |   |   |  
-Yes | databasejoin |   |   |   |  
+Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 Yes | date |   |   |   |  
   | digsig |   |   |   |  
 Yes | display |   |   |   |  
 Yes | dropdown |   |   |   |  
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
-Yes | field |   |   |   |  
+Yes | field |   | OK  |   |  
 Yes | fileupload |   |   |   |  
 Yes | folder |   |   |   |  
 Yes | googlemap |   |   |   |  
   | googleometer |   |   |   |  
-Yes | image |   |   |   |  
-Yes | internalid |   |   |   |  
+Yes | image |   |  |   |  
+Yes | internalid |   | OK  |   |  
 Yes | ip |   |   |   |  
-Yes | jdate |   |   |   |  
+Yes | jdate |   | OK  |   |  
 Yes | jsperiodical |   |   |   |  
 Yes | link |   |   |   |  
 Yes | lockrow |   |   |   |  
@@ -56,7 +56,7 @@ Yes | sequence |   |   |   |  
   | slider |   |   |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
-Yes | textarea |   |   |   |  
+Yes | textarea |   | OK  |   |  ok, including WYSIWYG
   | thumbs |   |   |   |  
   | time |   |   |   |  
   | timer |   |   |   |  
