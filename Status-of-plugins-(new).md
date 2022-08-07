@@ -18,15 +18,15 @@ Yes | email |   |   |   |  
   | notification |   |   |   |  
 Yes | php |   |   |   |  
   | **Element:** |   |   |   |  
-  | access |   |   |   |  
-  | attending |   |   |   |  
-Yes | birthday |   |   |   |  
+Yes | access |   | OK  |   | Updated and working 
+No  | attending |   |   |   | JS console errors, does not work in J!3 also 
+Yes | birthday |   | OK  |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
 Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown |   |   |   |  
 Yes | checkbox |   | OK  |   | working: suboptions, eval populate, frontend add (with/without save additions) 
-Yes | colourpicker |   |   |   |  
+Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
 Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 Yes | date |   |   |   |  
