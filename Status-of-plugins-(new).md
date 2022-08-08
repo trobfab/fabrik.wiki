@@ -31,7 +31,7 @@ Yes | count |   |   |   |  
 Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 Yes | date |   |   |   |  
   | digsig |   |   |   |  
-Yes | display |   |   |   |  
+Yes | display |   | OK  |   |  
 Yes | dropdown |   |   |   |  
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
