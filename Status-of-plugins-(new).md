@@ -25,14 +25,14 @@ Yes | button |   |   |   |  
 Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown |   |   |   |  
-Yes | checkbox |   | OK  |   | working: suboptions, eval populate, frontend add (with/without save additions) 
+Yes | checkbox |   | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
 Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
 Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
-Yes | date | High  | NOK  | Issue  |  See issue #203
+Yes | date | High  | NOK  | Issue  |  See issue #203. Also needs BS5 update. Make equal to jdate
   | digsig |   |   |   |  
 Yes | display |   | OK  |   |  
-Yes | dropdown |   |   |   |  
+Yes | dropdown |   | NOK  |   | Needs BS5 update
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
 Yes | field |   | OK  |   |  
