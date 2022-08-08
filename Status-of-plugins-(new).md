@@ -29,7 +29,7 @@ Yes | checkbox |   | OK  |   | working: suboptions, eval populate, frontend a
 Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
 Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
-Yes | date |   |   | Yes  |  See issue #
+Yes | date |   |   | Yes  |  See issue #203
   | digsig |   |   |   |  
 Yes | display |   | OK  |   |  
 Yes | dropdown |   |   |   |  
@@ -43,7 +43,7 @@ Yes | googlemap |   |   |   |  
 Yes | image |   |  |   |  
 Yes | internalid |   | OK  |   |  
 Yes | ip |   |   |   |  
-Yes | jdate |   |   | Yes  | See issue # 
+Yes | jdate |   |   | Yes  | See issue #203 
 Yes | jsperiodical |   |   |   |  
 Yes | link |   |   |   |  
 Yes | lockrow |   |   |   |  
