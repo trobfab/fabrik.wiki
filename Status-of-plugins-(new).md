@@ -19,7 +19,7 @@ Yes | email |   |   |   |  
 Yes | php |   |   |   |  
   | **Element:** |   |   |   |  
 Yes | access |   | OK  |   | Updated and working 
-No  | attending |   |   |   | JS console errors, does not work in J!3 also 
+No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday |   | OK  |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
 Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
