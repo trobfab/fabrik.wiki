@@ -3,7 +3,7 @@
 </head>
 
 <body>
-## A list of tested plugins, working/not working. 
+A list of tested plugins, working/not working. 
 For all element plugins a valid default value must be set.
 
 In Fabrik4? | Plugin | Priority | Working | Issue | Description
