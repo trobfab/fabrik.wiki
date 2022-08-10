@@ -19,9 +19,9 @@ Yes | email |   |   |   |  
   | notification |   |   |   |  
 Yes | php |   |   |   |  
   | **Element:** |   |   |   |  
-Yes | access |   | OK |   | Updated and working 
+Yes | access | Optional | OK |   | Updated and working 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
-Yes | birthday |   | OK |   | But day/month/year not inline (yet) 
+Yes | birthday | Optional | OK |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
