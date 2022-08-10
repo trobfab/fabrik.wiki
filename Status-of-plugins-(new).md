@@ -23,28 +23,28 @@ Yes | access |   | OK  |   | Updated and working 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday |   | OK  |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
-Yes | calc |   | OK  |   |  working: code, placeholders, ajax calc
+Yes | calc | Must have  | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
-Yes | cascadingdropdown |   |   |   |  
-Yes | checkbox |   | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
+Yes | cascadingdropdown | Must have  |   |   |  
+Yes | checkbox | Must have  | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
 Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
-Yes | databasejoin |   | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
-Yes | date | High  | NOK  | Issue  |  See issue #203. Also needs BS5 update. Make equal to jdate
+Yes | databasejoin | Must have  | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
+Yes | date | Must have  | NOK  | #203  |  
   | digsig |   |   |   |  
 Yes | display |   | OK  |   |  
-Yes | dropdown |   | NOK  |   | Needs BS5 update
+Yes | dropdown | Must have  | NOK  |   | Needs BS5 update
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
-Yes | field |   | OK  |   |  
+Yes | field | Required  | OK  |   |  
 Yes | fileupload |   |   |   |  
-Yes | folder |   | OK  |   |  
+Yes | folder | Optional  | OK  |   | Updated and working 
 Yes | googlemap |   |   |   |  
   | googleometer |   |   |   |  
-Yes | image |   | OK  |   |  
-Yes | internalid |   | OK  |   |  
-Yes | ip |   | OK  |   |  
-Yes | jdate | High  | NOK  | Issue  | See issue #203 
+Yes | image |   | OK  |   | Updated and working 
+Yes | internalid | Required  | OK  |   |  
+Yes | ip | Optional  | OK  |   | Updated and working 
+Yes | jdate | Required  | NOK  | #203  | 
 Yes | jsperiodical |   |   |   |  
 Yes | link |   |   |   |  
 Yes | lockrow |   |   |   |  
@@ -57,7 +57,7 @@ Yes | sequence |   |   |   |  
   | slider |   |   |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
-Yes | textarea |   | OK  |   |  ok, including WYSIWYG
+Yes | textarea | Must have  | OK  |   |  ok, including WYSIWYG
   | thumbs |   |   |   |  
   | time |   |   |   |  
   | timer |   |   |   |  
@@ -66,7 +66,7 @@ Yes | total |   |   |   |  
   | user |   |   |   |  
   | usergroup |   |   |   |  
   | viewlevel |   |   |   |  
-Yes | yesno |   |   |   |  
+Yes | yesno | Must have  |   |   |  
   | youtube |   |   |   |  
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
