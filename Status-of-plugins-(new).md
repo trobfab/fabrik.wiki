@@ -23,17 +23,17 @@ Yes | access |   | OK  |   | Updated and working 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday |   | OK  |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
-Yes | calc | Must have  | OK  |   |  working: code, placeholders, ajax calc
+Yes | calc | Must-have  | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Must have  |   |   |  
-Yes | checkbox | Must have  | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
+Yes | checkbox | Must-have  | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
 Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
-Yes | databasejoin | Must have  | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
-Yes | date | Must have  | NOK  | #203  |  
+Yes | databasejoin | Must-have  | OK  |   |  working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
+Yes | date | Must-have  | NOK  | #203  |  
   | digsig |   |   |   |  
 Yes | display |   | OK  |   |  
-Yes | dropdown | Must have  | NOK  |   | Needs BS5 update
+Yes | dropdown | Must-have  | NOK  |   | Needs BS5 update
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
 Yes | field | Required  | OK  |   |  
