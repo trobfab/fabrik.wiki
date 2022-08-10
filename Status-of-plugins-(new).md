@@ -38,12 +38,12 @@ Yes | dropdown |   | NOK  |   | Needs BS5 update
   | fblike |   |   |   |  
 Yes | field |   | OK  |   |  
 Yes | fileupload |   |   |   |  
-Yes | folder |   |   |   |  
+Yes | folder |   | OK  |   |  
 Yes | googlemap |   |   |   |  
   | googleometer |   |   |   |  
-Yes | image |   |  |   |  
+Yes | image |   | OK  |   |  
 Yes | internalid |   | OK  |   |  
-Yes | ip |   |   |   |  
+Yes | ip |   | OK  |   |  
 Yes | jdate | High  | NOK  | Issue  | See issue #203 
 Yes | jsperiodical |   |   |   |  
 Yes | link |   |   |   |  
