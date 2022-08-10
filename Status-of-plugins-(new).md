@@ -4,7 +4,7 @@
 
 <body>
 A list of tested plugins, working/not working. 
-For all element plugins a valid default value must be set.
+For some element plugins a valid default value must be set.
 
 In Fabrik4? | Plugin | Usability | Working | Issue | Description
 -- | -- | -- | -- | -- | --
