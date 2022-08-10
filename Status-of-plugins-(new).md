@@ -27,7 +27,7 @@ Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Popular |   |   |  
 Yes | checkbox | Popular | NOK |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
-Yes | colourpicker |   | OK |   | Updated and working 
+Yes | colourpicker | Optional | OK |   | Updated and working 
 Yes | count |   |   |   |  
 Yes | databasejoin | Popular | OK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 Yes | date | Popular | NOK | #203 |  
