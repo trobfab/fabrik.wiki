@@ -6,7 +6,7 @@
 A list of tested plugins, working/not working. 
 For all element plugins a valid default value must be set.
 
-In Fabrik4? | Plugin | Priority | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content |   | OK |   | seems to be ok 
