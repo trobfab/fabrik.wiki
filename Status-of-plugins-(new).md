@@ -25,7 +25,7 @@ Yes | birthday |   | OK  |   | But day/month/year not inline (yet) 
 Yes | button |   |   |   |  
 Yes | calc | Must-have  | OK  |   |  working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
-Yes | cascadingdropdown | Must have  |   |   |  
+Yes | cascadingdropdown | Must-have  |   |   |  
 Yes | checkbox | Must-have  | NOK  |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
 Yes | colourpicker |   | OK  |   | Updated and working 
 Yes | count |   |   |   |  
