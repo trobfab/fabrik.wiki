@@ -32,7 +32,7 @@ Yes | count |   |   |   |  
 Yes | databasejoin | Popular | OK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
 Yes | date | Popular | NOK | #203 |  
   | digsig |   |   |   |  
-Yes | display |   | OK  |   |  
+Yes | display | Optional | OK  |   |  
 Yes | dropdown | Popular | NOK |   | Needs BS5 update
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
@@ -41,7 +41,7 @@ Yes | fileupload |   |   |   |  
 Yes | folder | Optional | OK |   | Updated and working 
 Yes | googlemap |   |   |   |  
   | googleometer |   |   |   |  
-Yes | image |   | OK |   | Updated and working 
+Yes | image | Optional | OK |   | Updated and working 
 Yes | internalid | Required | OK |   |  
 Yes | ip | Optional | OK |   | Updated and working 
 Yes | jdate | Required | NOK | #203 | 
