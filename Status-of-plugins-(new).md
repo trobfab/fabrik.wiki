@@ -39,7 +39,7 @@ Yes | dropdown | Popular | NOK |   | Needs BS5 update
 Yes | field | Required | OK |   |  
 Yes | fileupload |   |   |   |  
 Yes | folder | Optional | OK |   | Updated and working 
-Yes | googlemap |   |   |   |  
+Yes | googlemap |   |  OK |   |  
   | googleometer |   |   |   |  
 Yes | image | Optional | OK |   | Updated and working 
 Yes | internalid | Required | OK |   |  
@@ -57,14 +57,14 @@ Yes | sequence |   |   |   |  
   | slider |   |   |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
-Yes | textarea | Popular | OK |   | ok, including WYSIWYG
+Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
   | thumbs |   |   |   |  
   | time |   |   |   |  
   | timer |   |   |   |  
   | timestamp |   |   |   |  
 Yes | total |   |   |   |  
   | user |   |   |   |  
-  | usergroup |   |   |   |  
+  | usergroup |   | OK  |   |  
   | viewlevel |   |   |   |  
 Yes | yesno | Popular |   |   |  
   | youtube |   |   |   |  
@@ -76,12 +76,12 @@ Yes | autofill |   |   |   |  
 Yes | comment |   |   |   |  
 Yes | confirmation |   |   |   |  
 Yes | consent |   |   |   |  
-Yes | email |   |   |   | (incl. PDF attachment, send to group) 
+Yes | email |   | OK  |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
   | ftp |   |   |   |  
   | j2store |   |   |   |  
   | joompush |   |   |   |  
-  | juser |   |   |   |  
+  | juser |   |  OK |   |  
   | kunena |   |   |   |  
 Yes | limit |   |   |   |  
 Yes | log |   |   |   |  
@@ -132,7 +132,7 @@ Yes | isemail |   |   |   |  
 Yes | isgreaterorlessthan |   |   |   |  
 Yes | isiban |   |   |   |  
 Yes | isnot |   |   |   |  
-Yes | isnumeric |   |   |   |  
+Yes | isnumeric |   | OK  |   |  
 Yes | isuniquevalue |   |   |   |  
 Yes | notempty |   | OK |   | ok with default settings
   | openprovider |   |   |   |  
@@ -148,7 +148,7 @@ Yes | calendar |   |   |   |  
 Yes | fullcalendar |   |   |   |  
   | fusion_gantt_chart |   |   |   |  
   | fusionchart |   |   |   |  
-  | googlemap |   |   |   |  
+  | googlemap |   |  OK |   |  
   | media |   |   |   |  
   | nvd3_chart |   |   |   |  
   | slideshow |   |   |   |  
