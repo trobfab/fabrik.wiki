@@ -145,10 +145,10 @@ Yes | userexists |   |   |   |  
 Yes | calendar |   |   |   |  
   | chart |   |   |   |  
   | coverflow |   |   |   |  
-Yes | fullcalendar |   |   |   |  
+Yes | fullcalendar |   | OK  |   |  maybe some styling missing
   | fusion_gantt_chart |   |   |   |  
   | fusionchart |   |   |   |  
-  | googlemap |   |  OK |   |  
+Yes  | googlemap |   |  OK |   |  
   | media |   |   |   |  
   | nvd3_chart |   |   |   |  
   | slideshow |   |   |   |  
