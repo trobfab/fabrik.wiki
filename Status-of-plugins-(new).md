@@ -30,23 +30,23 @@ Yes | checkbox | Popular | NOK |   | working: suboptions, eval populate, fronte
 Yes | colourpicker | Optional | OK |   | Updated and working 
 No | count |   |   |   |  
 Yes | databasejoin | Popular | OK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
-Yes | date | Popular | NOK | #203 |  
+Yes | date | Popular | NOK |   | Needs BS5 update 
   | digsig |   |   |   |  
 Yes | display | Optional | OK  |   |  
-Yes | dropdown | Popular | NOK |   | Needs BS5 update
+Yes | dropdown | Popular | OK |   |
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
 Yes | field | Required | OK |   |  
 Yes | fileupload |   |   |   |  
-Yes | folder | Optional | OK |   | Updated and working 
+Yes | folder | Optional | OK | Yes | Working , but has install issue
 Yes | googlemap |   |  OK |   |  
   | googleometer |   |   |   |  
 Yes | image | Optional | OK |   | Updated and working 
 Yes | internalid | Required | OK |   |  
 Yes | ip | Optional | OK |   | Updated and working 
-Yes | jdate | Required | NOK | #203 | 
+Yes | jdate | Required | OK |   | 
 Yes | jsperiodical |   |   |   |  
-Yes | link |   |   |   |  
+Yes | link |   |   | OK |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
 Yes | password |   |   |   |  
