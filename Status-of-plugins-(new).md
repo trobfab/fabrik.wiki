@@ -110,7 +110,6 @@ Yes | canviewrow |   |   |   |  
 Yes | copy |   |   |   |  
 Yes | download |   |   |   |  
 Yes | email |   |   |   |  
-Yes | inlineedit |   |   |   |  
 Yes | js |   |   |   |  
 Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
