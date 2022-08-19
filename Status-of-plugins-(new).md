@@ -66,7 +66,7 @@ Yes | total |   |   |   |  
   | user |   |   |   |  
   | usergroup |   | OK  |   |  
   | viewlevel |   |   |   |  
-Yes | yesno | Popular |   |   |  
+Yes | yesno | Popular |   | Needs work in formatting. Should change to basic BS5 yes/no toggler  |  
   | youtube |   |   |   |  
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
