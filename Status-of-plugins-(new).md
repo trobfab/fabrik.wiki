@@ -26,10 +26,10 @@ Yes | button |   |   |   |  
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Popular |   |   |  
-Yes | checkbox | Popular | NOK |   | working: suboptions, eval populate, frontend add (with/without save additions) Needs BS5 update
+Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker | Optional | OK |   | Updated and working 
 No | count |   |   |   |  
-Yes | databasejoin | Popular | OK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select
+Yes | databasejoin | Popular | NOK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select (outocomplete not working)
 Yes | date | Popular | NOK |   | Needs BS5 update 
   | digsig |   |   |   |  
 Yes | display | Optional | OK  |   |  
