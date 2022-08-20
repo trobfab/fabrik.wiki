@@ -19,7 +19,7 @@ Yes | email |   |   |   |  
   | notification |   |   |   |  
 Yes | php |   |   |   |  
   | **Element:** |   |   |   |  
-Yes | access | Optional | OK |   | Updated and working 
+Yes | access | Optional | OK |   | 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday | Optional | OK |   |  
 Yes | button |   |   |   |  
@@ -27,7 +27,7 @@ Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Popular |   |   |  
 Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
-Yes | colourpicker | Optional | OK |   | Updated and working 
+Yes | colourpicker | Optional | OK |   |  
 No  | count |   |   |   |  
 Yes | databasejoin | Popular | NOK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select (autocomplete not working)
 Yes | date | Popular | OK |   | 
@@ -41,9 +41,9 @@ Yes | fileupload |   |   |   |  
 Yes | folder | Optional | OK | Yes | Working , but has install issue
 Yes | googlemap |   | OK |   |  
   | googleometer |   |   |   |  
-Yes | image | Optional | OK |   | Updated and working 
+Yes | image | Optional | OK |   | 
 Yes | internalid | Required | OK |   |  
-Yes | ip | Optional | OK |   | Updated and working 
+Yes | ip | Optional | OK |   |  
 Yes | jdate | Required | OK |   | 
 Yes | jsperiodical |   |   |   |  
 Yes | link | Optional | OK |   |  
