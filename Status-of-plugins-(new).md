@@ -39,7 +39,7 @@ Yes | dropdown | Popular | OK |   |
 Yes | field | Required | OK |   |  
 Yes | fileupload |   |   |   |  
 Yes | folder | Optional | OK | Yes | Working , but has install issue
-Yes | googlemap |   |  OK |   |  
+Yes | googlemap |   | OK |   |  
   | googleometer |   |   |   |  
 Yes | image | Optional | OK |   | Updated and working 
 Yes | internalid | Required | OK |   |  
