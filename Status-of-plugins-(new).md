@@ -32,7 +32,7 @@ No | count |   |   |   |  
 Yes | databasejoin | Popular | NOK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select (autocomplete not working)
 Yes | date | Popular | NOK |   | Needs BS5 update 
   | digsig |   |   |   |  
-Yes | display | Optional | OK  |   |  
+Yes | display | Optional | OK |   |  
 Yes | dropdown | Popular | OK |   |
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
@@ -64,9 +64,9 @@ Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it
   | timestamp |   |   |   |  
 Yes | total |   |   |   |  
   | user |   |   |   |  
-  | usergroup |   | OK  |   |  
+  | usergroup |   | OK |   |  
   | viewlevel |   |   |   |  
-Yes | yesno | Popular | NOK  |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
+Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
   | youtube |   |   |   |  
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
@@ -76,12 +76,12 @@ Yes | autofill |   |   |   |  
 Yes | comment |   |   |   |  
 Yes | confirmation |   |   |   |  
 Yes | consent |   |   |   |  
-Yes | email |   | OK  |   | (incl. PDF attachment, send to group) 
+Yes | email |   | OK |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
   | ftp |   |   |   |  
   | j2store |   |   |   |  
   | joompush |   |   |   |  
-  | juser |   |  OK |   |  
+  | juser |   | OK |   |  
   | kunena |   |   |   |  
 Yes | limit |   |   |   |  
 Yes | log |   |   |   |  
@@ -131,7 +131,7 @@ Yes | isemail |   |   |   |  
 Yes | isgreaterorlessthan |   |   |   |  
 Yes | isiban |   |   |   |  
 Yes | isnot |   |   |   |  
-Yes | isnumeric |   | OK  |   |  
+Yes | isnumeric |   | OK |   |  
 Yes | isuniquevalue |   |   |   |  
 Yes | notempty |   | OK |   | ok with default settings
   | openprovider |   |   |   |  
@@ -144,10 +144,10 @@ Yes | userexists |   |   |   |  
 Yes | calendar |   |   |   |  
   | chart |   |   |   |  
   | coverflow |   |   |   |  
-Yes | fullcalendar |   | OK  |   |  maybe some styling missing
+Yes | fullcalendar |   | OK |   |  maybe some styling missing
   | fusion_gantt_chart |   |   |   |  
   | fusionchart |   |   |   |  
-Yes  | googlemap |   |  OK |   |  
+Yes  | googlemap |   | OK |   |  
   | media |   |   |   |  
   | nvd3_chart |   |   |   |  
   | slideshow |   |   |   |  
