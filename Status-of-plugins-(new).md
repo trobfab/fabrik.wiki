@@ -31,7 +31,7 @@ Yes | colourpicker | Optional | OK |   | Updated and working 
 No | count |   |   |   |  
 Yes | databasejoin | Popular | NOK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select (autocomplete not working)
 Yes | date | Popular | NOK |   | Needs BS5 update 
-  | digsig |   |   |   |  
+Yes | digsig | Optional | OK |   |  
 Yes | display | Optional | OK |   |  
 Yes | dropdown | Popular | OK |   |
   | fbcomment |   |   |   |  
