@@ -28,7 +28,7 @@ Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Popular |   |   |  
 Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker | Optional | OK |   | Updated and working 
-No | count |   |   |   |  
+No  | count |   |   |   |  
 Yes | databasejoin | Popular | NOK |   | working: data-where with placeholders and ajax-update, render dropdown, radio, checkbox (i.e. repeat table build correctly), frontend add/select (autocomplete not working)
 Yes | date | Popular | NOK |   | Needs BS5 update 
 Yes | digsig | Optional | OK |   |  
@@ -46,7 +46,7 @@ Yes | internalid | Required | OK |   |  
 Yes | ip | Optional | OK |   | Updated and working 
 Yes | jdate | Required | OK |   | 
 Yes | jsperiodical |   |   |   |  
-Yes | link |   | OK |   |  
+Yes | link | Optional | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
 Yes | password |   |   |   |  
@@ -64,7 +64,7 @@ Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it
   | timestamp |   |   |   |  
 Yes | total |   |   |   |  
   | user |   |   |   |  
-  | usergroup |   | OK |   |  
+Yes | usergroup | Optional | OK |   |  
   | viewlevel |   |   |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
   | youtube |   |   |   |  
@@ -76,12 +76,12 @@ Yes | autofill |   |   |   |  
 Yes | comment |   |   |   |  
 Yes | confirmation |   |   |   |  
 Yes | consent |   |   |   |  
-Yes | email |   | OK |   | (incl. PDF attachment, send to group) 
+Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
   | ftp |   |   |   |  
   | j2store |   |   |   |  
   | joompush |   |   |   |  
-  | juser |   | OK |   |  
+Yes | juser | Optional | OK |   |  
   | kunena |   |   |   |  
 Yes | limit |   |   |   |  
 Yes | log |   |   |   |  
@@ -91,7 +91,7 @@ Yes | log |   |   |   |  
 Yes | notification |   |   |   |  
 Yes | paginate |   |   |   |  
   | paypal |   |   |   |  
-Yes | php |   | OK |   | (onLoad, onBefore) working with default settings
+Yes | php | Popular | OK |   | (onLoad, onBefore) working with default settings
 Yes | receipt |   |   |   |  
 Yes | redirect |   |   |   |  
   | rest |   |   |   |  
@@ -115,7 +115,7 @@ Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
 Yes | lockrow |   |   |   |  
 Yes | order |   |   |   |  
-Yes | php |   | OK |   | working with default settings 
+Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events |   |   |   |  
 Yes | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
