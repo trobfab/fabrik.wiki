@@ -46,7 +46,7 @@ Yes | internalid | Required | OK |   |  
 Yes | ip | Optional | OK |   | Updated and working 
 Yes | jdate | Required | OK |   | 
 Yes | jsperiodical |   |   |   |  
-Yes | link |   |   | OK |  
+Yes | link |   | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
 Yes | password |   |   |   |  
