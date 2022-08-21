@@ -49,7 +49,7 @@ Yes | jsperiodical |   |   |   |  
 Yes | link | Optional | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
-Yes | password |   |   |   |  
+Yes | password |   | OK  |   |  
   | picklist |   |   |   |  
 Yes | radiobutton |   |   |   |  
   | rating |   |   |   |  
