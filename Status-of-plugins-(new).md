@@ -93,7 +93,7 @@ Yes | paginate |   |   |   |  
   | paypal |   |   |   |  
 Yes | php | Popular | OK |   | (onLoad, onBefore) working with default settings
 Yes | receipt |   |   |   |  
-Yes | redirect | Required  |   |   |  
+Yes | redirect | Required  | OK  |  Seems to work OK. |  
   | rest |   |   |   |  
   | salesforce |   |   |   |  
   | sms |   |   |   |  
