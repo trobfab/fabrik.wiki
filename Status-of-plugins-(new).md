@@ -37,7 +37,7 @@ Yes | dropdown | Popular | OK |   |
   | fbcomment |   |   |   |  
   | fblike |   |   |   |  
 Yes | field | Required | OK |   |  
-Yes | fileupload |  Popular |  OK | Basic upload works, haven't tried all the various options but I don't see why they should not work  |  
+Yes | fileupload |  Popular |  OK |  | Basic upload works, haven't tried all the various options but I don't see why they should not work 
 Yes | folder | Optional | OK | Yes | Working , but has install issue
 Yes | googlemap |   | OK |   |  
   | googleometer |   |   |   |  
