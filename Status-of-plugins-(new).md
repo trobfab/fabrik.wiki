@@ -39,7 +39,7 @@ Yes | dropdown | Popular | OK |   |
 Yes | field | Required | OK |   |  
 Yes | fileupload |  Popular |  OK |  | Basic upload works, haven't tried all the various options but I don't see why they should not work 
 Yes | folder | Optional | OK | Yes | Working , but has install issue
-Yes | googlemap |   | OK |   |  
+Yes | googlemap | Optional | OK |   |  
   | googleometer |   |   |   |  
 Yes | image | Optional | OK |   | 
 Yes | internalid | Required | OK |   |  
@@ -49,23 +49,23 @@ Yes | jsperiodical |   |   |   |  
 Yes | link | Optional | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
-Yes | password |   | OK  |   |  
+Yes | password |   | OK |   |  
   | picklist |   |   |   |  
 Yes | radiobutton |   |   |   |  
   | rating |   |   |   |  
-Yes | sequence |   |   |   |  
+Yes | sequence | Optional | OK |   |  
   | slider |   |   |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
   | thumbs |   |   |   |  
-  | time |   |   |   |  
+Yes | time | Optional | OK |   |  
   | timer |   |   |   |  
   | timestamp |   |   |   |  
 Yes | total |   |   |   |  
   | user |   |   |   |  
 Yes | usergroup | Optional | OK |   |  
-  | viewlevel |   |   |   |  
+Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
   | youtube |   |   |   |  
   | **Form:** |   |   |   |  
