@@ -59,11 +59,11 @@ Yes | sequence | Optional | OK |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
   | thumbs |   |   |   |  
-Yes | time | Optional | NOK | Yes | Invalid default value 
-  | timer |   |   |   |  
+Yes | time | Optional | OK |   |  
+Yes | timer | Optional |   | OK | Start/stop button text need some styling 
 Yes | timestamp | Optional | OK |   |  
 Yes | total |   |   |   |  
-Yes | user | Optional | OK |   |  
+Yes | user | Optional | OK |   | Needs styling  
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
