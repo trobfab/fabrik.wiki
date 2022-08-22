@@ -49,9 +49,9 @@ Yes | jsperiodical |   |   |   |  
 Yes | link | Optional | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
-Yes | password |   | OK |   |  
-Yes | picklist |   | OK |   |  
-Yes | radiobutton |   | OK |   |  
+Yes | password | Optional | OK |   |  
+Yes | picklist | Optional | OK |   |  
+Yes | radiobutton | Optional | OK |   |  
   | rating |   |   |   |  
 Yes | sequence | Optional | OK |   |  
   | slider |   |   |   |  
