@@ -61,9 +61,9 @@ Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it
   | thumbs |   |   |   |  
 Yes | time | Optional | NOK | Yes | Invalid default value 
   | timer |   |   |   |  
-  | timestamp |   |   |   |  
+Yes | timestamp | Optional | OK |   |  
 Yes | total |   |   |   |  
-  | user |   |   |   |  
+Yes | user | Optional | OK |   |  
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
