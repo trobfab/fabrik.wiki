@@ -59,7 +59,7 @@ Yes | sequence | Optional | OK |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
   | thumbs |   |   |   |  
-Yes | time | Optional | OK |   |  
+Yes | time | Optional | NOK | Yes | Invalid default value 
   | timer |   |   |   |  
   | timestamp |   |   |   |  
 Yes | total |   |   |   |  
