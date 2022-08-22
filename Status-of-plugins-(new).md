@@ -22,7 +22,7 @@ Yes | php |   |   |   |  
 Yes | access | Optional | OK |   | 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday | Optional | OK |   |  
-Yes | button |   |   |   |  
+No  | button |   |   |   | Does not work in J!3 
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha |   |   |   |  
 Yes | cascadingdropdown | Popular |   |   |  
