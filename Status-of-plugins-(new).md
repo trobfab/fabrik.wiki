@@ -50,8 +50,8 @@ Yes | link | Optional | OK |   |  
 Yes | lockrow |   |   |   |  
 Yes | notes |   |   |   |  
 Yes | password |   | OK |   |  
-  | picklist |   |   |   |  
-Yes | radiobutton |   |   |   |  
+Yes | picklist |   | OK |   |  
+Yes | radiobutton |   | OK |   |  
   | rating |   |   |   |  
 Yes | sequence | Optional | OK |   |  
   | slider |   |   |   |  
