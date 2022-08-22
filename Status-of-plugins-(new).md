@@ -58,7 +58,7 @@ Yes | sequence | Optional | OK |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
-  | thumbs |   |   |   |  
+Yes | thumbs |   | OK |   |  
 Yes | time | Optional | OK |   |  
 Yes | timer | Optional | OK |   | Start/stop button text need some styling 
 Yes | timestamp | Optional | OK |   |  
