@@ -60,7 +60,7 @@ Yes | sequence | Optional | OK |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
   | thumbs |   |   |   |  
 Yes | time | Optional | OK |   |  
-Yes | timer | Optional |   | OK | Start/stop button text need some styling 
+Yes | timer | Optional | OK |   | Start/stop button text need some styling 
 Yes | timestamp | Optional | OK |   |  
 Yes | total |   |   |   |  
 Yes | user | Optional | OK |   | Needs styling  
