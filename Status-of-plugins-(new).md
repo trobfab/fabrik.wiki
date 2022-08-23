@@ -54,7 +54,7 @@ Yes | picklist | Optional | OK |   |  
 Yes | radiobutton | Optional | OK |   |  
   | rating |   |   |   |  
 Yes | sequence | Optional | OK |   |  
-  | slider |   |   |   |  
+Yes | slider | Optional | OK |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
