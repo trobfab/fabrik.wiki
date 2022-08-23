@@ -24,7 +24,7 @@ No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday | Optional | OK |   |  
 No  | button |   |   |   | Does not work in J!3 
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
-Yes | captcha |   |   |   |  
+Yes | captcha |   | OK |   | BS5 Updated. Didn't check working, but should be ok.
 Yes | cascadingdropdown | Popular |   |   |  
 Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker | Optional | OK |   |  
@@ -60,10 +60,10 @@ Yes | slider | Optional | OK |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
 Yes | thumbs |   | OK |   |  
 Yes | time | Optional | OK |   |  
-Yes | timer | Optional | OK |   | Start/stop button text need some styling 
+Yes | timer | Optional | OK |   | 
 Yes | timestamp | Optional | OK |   |  
 Yes | total |   |   |   |  
-Yes | user | Optional | OK |   | Needs styling  
+Yes | user | Optional | OK |   | Needs BS5 styling  
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
