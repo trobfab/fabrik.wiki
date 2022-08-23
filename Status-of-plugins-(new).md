@@ -24,7 +24,7 @@ No  | attending |   |   |   | JS console errors. Does not work in J!3. 
 Yes | birthday | Optional | OK |   |  
 No  | button |   |   |   | Does not work in J!3 
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
-Yes | captcha |   | OK |   | BS5 Updated. Didn't check working, but should be ok.
+Yes | captcha | Optional | OK |   | BS5 Updated. Didn't check working, but should be ok.
 Yes | cascadingdropdown | Popular |   |   |  
 Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker | Optional | OK |   |  
@@ -45,10 +45,10 @@ Yes | image | Optional | OK |   |
 Yes | internalid | Required | OK |   |  
 Yes | ip | Optional | OK |   |  
 Yes | jdate | Required | OK |   | 
-Yes | jsperiodical |   |   |   |  
+Yes | jsperiodical | Optional |   |   |  
 Yes | link | Optional | OK |   |  
-Yes | lockrow |   |   |   |  
-Yes | notes |   |   |   |  
+Yes | lockrow | Optional |   |   |  
+Yes | notes | Optional |   |   |  
 Yes | password | Optional | OK |   |  
 Yes | picklist | Optional | OK |   |  
 Yes | radiobutton | Optional | OK |   |  
@@ -58,11 +58,11 @@ Yes | slider | Optional | OK |   |  
   | spotify |   |   |   |  
   | tags |   |   |   |  
 Yes | textarea | Required | OK |   | ok, including WYSIWYG. Required because it's a default type for list creation via "Import"
-Yes | thumbs |   | OK |   |  
+Yes | thumbs | Optional | OK |   |  
 Yes | time | Optional | OK |   |  
 Yes | timer | Optional | OK |   | 
 Yes | timestamp | Optional | OK |   |  
-Yes | total |   |   |   |  
+Yes | total | Optional |   |   |  
 Yes | user | Optional | OK |   | Needs BS5 styling  
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
