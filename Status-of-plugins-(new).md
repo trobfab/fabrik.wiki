@@ -25,7 +25,7 @@ Yes | birthday | Optional | OK |   |  
 No  | button |   |   |   | Does not work in J!3 
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha | Optional | OK |   | BS5 Updated. Didn't check working, but should be ok.
-Yes | cascadingdropdown | Popular |   |   |  
+Yes | cascadingdropdown | Popular | OK |  | Working with as dropdown, checkboxes and radios.
 Yes | checkbox | Popular | OK |   | working: suboptions, eval populate, frontend add (with/without save additions) 
 Yes | colourpicker | Optional | OK |   |  
 No  | count |   |   |   |  
