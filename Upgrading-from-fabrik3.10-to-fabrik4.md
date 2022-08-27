@@ -4,7 +4,9 @@ Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Poten
 
 Element advanced php code needs to have proper namespace use statements such as use Joomla\CMS\Factory; There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1.
 
-Make sure all tables for the plugins that are using table(s) are available in the J!3 database. You will need phpMyAdmin for that. The table(s) for a plugin that you installed, may not be created if you did not use the plugin i.e. stored a record. You will not be able to install fabrik 4 if a table for a plugin is missing.
+If you have installed any plugin(s) that create additional database table(s), then check if these table(s) are available in the J!3 database. You will need phpMyAdmin for that. The table(s) and columns in the table(s) for a plugin that you installed, may not be created if you did not use the plugin i.e. stored a record. So make sure you used these plugins or uninstall them before you do the upgrade. You will not be able to install fabrik 4 if a table or a column for a plugin is missing. Currently the following plugins create additional tables: 
+* Element plugins: rating, sequence, thumbs.
+* Form plugins: comment, consent, log, notification, subscriptions
 
 The bootstrap classes have changed for BS5, however, we have added code to transpose your existing classes, either input-xx, spanx or col-md, to the new classes on the fly so you do not need to change them prior to upgrading. Also, whenever you edit an element that has a bootstrap class associated with it, it will be updated on save to the new class.
 
@@ -15,4 +17,4 @@ The bootstrap classes have changed for BS5, however, we have added code to trans
 1. Upgrade to J!4: Change to joomla next. The compatibility check will find fabrik issues (mostly plugins), upgrade anyway. 
 1. Live update: J!3 will be upgraded to J!4. After upgrade J!4 reports database warnings and errors. These will be repaired when fabrik4 is installed.
 1. Install fabrik4. This will take some time.
-1. In J!4 go to system-> manage -> extensions -> select all and search for fabrik. Enable all fabrik version 4.x installed extensions and plugins only. **Leave all fabrik version 3.10 extensions and plugins disabled, because they may not work, are not supported and may cause warnings or errors.**
+1. In J!4 go to system-> manage -> extensions -> select all and search for fabrik. Enable all fabrik version 4.x installed extensions and plugins only. **Leave all fabrik version 3.10 extensions and plugins disabled, because they may not work, are not supported and may cause warnings or errors.** 
