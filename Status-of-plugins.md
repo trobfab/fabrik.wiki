@@ -73,7 +73,7 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
   | article |   |   |   |  
 Yes | autofill |   |   |   |  
   | clone |   |   |   |  
-Yes | comment |   |   |   |  
+Yes | comment |   |  OK |   |  
 No  | confirmation |   |   |   | Re-edit does not work in J!3
 Yes | consent |   |   |   |  
 Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
