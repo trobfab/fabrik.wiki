@@ -110,7 +110,7 @@ Yes | canviewrow |   | OK  |   |  
 Yes | copy |   | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email |   |   |   |  
-Yes | js |   |   |   |  
+Yes | js |   | OK  |   |  
 Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
 Yes | lockrow |   |   |   |  
