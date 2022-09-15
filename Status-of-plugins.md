@@ -104,10 +104,10 @@ Yes | upsert |   |   |   |  
   | zoom |   |   |   |  
   | **List:** |   |   |   |  
   | article |   |   |   |  
-Yes | candeleterow |   |   |   |  
-Yes | caneditrow |   |   |   |  
-Yes | canviewrow |   |   |   |  
-Yes | copy |   |   |   |  
+Yes | candeleterow |   | OK  |   |  
+Yes | caneditrow |   | OK  |   |  
+Yes | canviewrow |   | OK  |   |  
+Yes | copy |   | NOK  | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
 Yes | download |   |   |   |  
 Yes | email |   |   |   |  
 Yes | js |   |   |   |  
