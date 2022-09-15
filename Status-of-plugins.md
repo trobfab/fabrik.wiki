@@ -107,8 +107,8 @@ Yes | upsert |   |   |   |  
 Yes | candeleterow |   | OK  |   |  
 Yes | caneditrow |   | OK  |   |  
 Yes | canviewrow |   | OK  |   |  
-Yes | copy |   | NOK  | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
-Yes | download |   |   |   |  
+Yes | copy |   | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
+ ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email |   |   |   |  
 Yes | js |   |   |   |  
 Yes | link |   |   |   |  
