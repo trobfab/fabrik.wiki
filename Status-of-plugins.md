@@ -71,11 +71,11 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
-Yes | autofill |   | NOK | Yes | Working, but keeps asking for confirmation when set to yes. 
+Yes | autofill | Popular | NOK | Yes | Working, but keeps asking for confirmation when set to yes. 
   | clone |   |   |   |  
-Yes | comment |   | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
+Yes | comment | Optional | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
 No  | confirmation |   |   |   | Re-edit does not work in J!3
-Yes | consent |   |   |   |  
+Yes | consent | Optional |   |   |  
 Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
   | ftp |   |   |   |  
@@ -83,16 +83,16 @@ Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
   | joompush |   |   |   |  
 Yes | juser | Optional | OK |   |  
   | kunena |   |   |   |  
-Yes | limit |   |   |   |  
-Yes | log |   |   |   |  
+Yes | limit | Optional |   |   |  
+Yes | log | Optional |   |   |  
   | logs |   |   |   |  
   | mailchimp |   |   |   |  
   | mailgun |   |   |   |  
-Yes | notification |   |   |   |  
-Yes | paginate |   |   |   |  
+Yes | notification | Optional |   |   |  
+Yes | paginate | Optional |   |   |  
   | paypal |   |   |   |  
 Yes | php | Popular | OK |   | (onLoad, onBefore) working with default settings
-Yes | receipt |   |   |   |  
+Yes | receipt | Optional |   |   |  
 Yes | redirect | Required  | OK |   | Seems to work OK. 
   | rest |   |   |   |  
   | salesforce |   |   |   |  
@@ -100,54 +100,54 @@ Yes | redirect | Required  | OK |   | Seems to work OK. 
   | stripe |   |   |   |  
   | subscriptions |   |   |   |  
   | twitter |   |   |   |  
-Yes | upsert |   |   |   |  
+Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
   | **List:** |   |   |   |  
   | article |   |   |   |  
-Yes | candeleterow |   | OK |   |  
-Yes | caneditrow |   | OK |   |  
-Yes | canviewrow |   | OK |   |  
-Yes | copy |   | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
+Yes | candeleterow | Popular | OK |   |  
+Yes | caneditrow | Popular | OK |   |  
+Yes | canviewrow | Popular | OK |   |  
+Yes | copy | Optional | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email |   |   |   |  
-Yes | js |   | OK |   |  
-Yes | link |   |   |   |  
-Yes | listcsv |   |   |   |  
-Yes | lockrow |   |   |   |  
-Yes | order |   | OK |   |  
+Yes | js | Optional | OK |   |  
+Yes | link | Optional |   |   |  
+Yes | listcsv | Optional |   |   |  
+Yes | lockrow | Optional |   |   |  
+Yes | order | Optional | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
-Yes | php_events |   |   |   |  
+Yes | php_events | Popular |   |   |  
 Yes | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
-Yes | update_col |   |   |   |  
+Yes | update_col | Optional |   |   |  
   | webservice |   |   |   |  
   | **Validationrule:** |   |   |   |  
   | akismet |   |   |   |  
-Yes | areuniquevalues |   |   |   |  
-Yes | emailexists |   |   |   |  
-Yes | isalphanumeric |   |   |   |  
-Yes | isemail |   |   |   |  
-Yes | isgreaterorlessthan |   |   |   |  
-Yes | isiban |   |   |   |  
-Yes | isnot |   |   |   |  
-Yes | isnumeric |   | OK |   |  
-Yes | isuniquevalue |   |   |   |  
-Yes | notempty |   | OK |   | ok with default settings
+Yes | areuniquevalues | Popular |   |   |  
+Yes | emailexists | Optional |   |   |  
+Yes | isalphanumeric | Optional |   |   |  
+Yes | isemail | Optional |   |   |  
+Yes | isgreaterorlessthan | Popular |   |   |  
+Yes | isiban | Optional |   |   |  
+Yes | isnot | Popular |   |   |  
+Yes | isnumeric | Optional | OK |   |  
+Yes | isuniquevalue | Popular |   |   |  
+Yes | notempty | Popular | OK |   | ok with default settings
   | openprovider |   |   |   |  
-Yes | php |   | OK |   | ok with default settings
-Yes | regex |   |   |   |  
-Yes | specialchars |   |   |   |  
-Yes | userexists |   |   |   |  
+Yes | php | Optional | OK |   | ok with default settings
+Yes | regex | Optional |   |   |  
+Yes | specialchars | Optional |   |   |  
+Yes | userexists | Optional |   |   |  
   | **Visualization:** |   |   |   |  
   | approvals |   |   |   |  
-Yes | calendar |   |   |   |  
+Yes | calendar | Optional |   |   |  
   | chart |   |   |   |  
   | coverflow |   |   |   |  
-Yes | fullcalendar |   | OK |   |  maybe some styling missing
+Yes | fullcalendar | Optional | OK |   |  maybe some styling missing
   | fusion_gantt_chart |   |   |   |  
   | fusionchart |   |   |   |  
-Yes  | googlemap |   | OK |   |  
+Yes  | googlemap | Optional | OK |   |  
   | media |   |   |   |  
   | nvd3_chart |   |   |   |  
   | slideshow |   |   |   |  
