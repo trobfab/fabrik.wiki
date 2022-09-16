@@ -71,7 +71,7 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
-Yes | autofill |   |   |   |  
+Yes | autofill |   | NOK | Yes | Working, but keeps asking for confirmation when set to yes. 
   | clone |   |   |   |  
 Yes | comment |   | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
 No  | confirmation |   |   |   | Re-edit does not work in J!3
@@ -114,7 +114,7 @@ Yes | js |   | OK |   |  
 Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
 Yes | lockrow |   |   |   |  
-Yes | order |   |   |   |  
+Yes | order |   | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events |   |   |   |  
 Yes | pivot |   |   |   |  
