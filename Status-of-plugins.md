@@ -111,7 +111,7 @@ Yes | copy | Optional | NOK | Yes | Working, but when setting Default on Copy fo
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email |   |   |   |  
 Yes | js | Optional | OK |   |  
-Yes | link | Optional |   |   |  
+Yes | link | Optional | OK |   |  
 Yes | listcsv | Optional |   |   |  
 Yes | lockrow | Optional |   |   |  
 Yes | order | Optional | OK |   |  
