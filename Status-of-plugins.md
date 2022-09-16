@@ -62,7 +62,7 @@ Yes | thumbs | Optional | OK |   |  
 Yes | time | Optional | OK |   |  
 Yes | timer | Optional | OK |   | 
 Yes | timestamp | Optional | OK |   |  
-Yes | total | Optional |   |   |  
+Yes | total | Optional | OK |   |  
 Yes | user | Optional | OK |   | Needs BS5 styling  
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
@@ -73,7 +73,7 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
   | article |   |   |   |  
 Yes | autofill |   |   |   |  
   | clone |   |   |   |  
-Yes | comment |   |  OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
+Yes | comment |   | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
 No  | confirmation |   |   |   | Re-edit does not work in J!3
 Yes | consent |   |   |   |  
 Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
@@ -93,7 +93,7 @@ Yes | paginate |   |   |   |  
   | paypal |   |   |   |  
 Yes | php | Popular | OK |   | (onLoad, onBefore) working with default settings
 Yes | receipt |   |   |   |  
-Yes | redirect | Required  | OK  |   | Seems to work OK. 
+Yes | redirect | Required  | OK |   | Seems to work OK. 
   | rest |   |   |   |  
   | salesforce |   |   |   |  
   | sms |   |   |   |  
@@ -104,13 +104,13 @@ Yes | upsert |   |   |   |  
   | zoom |   |   |   |  
   | **List:** |   |   |   |  
   | article |   |   |   |  
-Yes | candeleterow |   | OK  |   |  
-Yes | caneditrow |   | OK  |   |  
-Yes | canviewrow |   | OK  |   |  
+Yes | candeleterow |   | OK |   |  
+Yes | caneditrow |   | OK |   |  
+Yes | canviewrow |   | OK |   |  
 Yes | copy |   | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email |   |   |   |  
-Yes | js |   | OK  |   |  
+Yes | js |   | OK |   |  
 Yes | link |   |   |   |  
 Yes | listcsv |   |   |   |  
 Yes | lockrow |   |   |   |  
