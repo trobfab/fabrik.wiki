@@ -113,7 +113,7 @@ Yes | email |   |   |   |  
 Yes | js | Optional | OK |   |  
 Yes | link | Optional | OK |   |  
 Yes | listcsv | Optional |   |   |  
-Yes | lockrow | Optional |   |   |  
+Yes | lockrow | Optional | NOK | Yes | Working, but user is unable to unlock 
 Yes | order | Optional | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events | Popular |   |   |  
