@@ -109,7 +109,7 @@ Yes | caneditrow | Popular | OK |   |  
 Yes | canviewrow | Popular | OK |   |  
 Yes | copy | Optional | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
-Yes | email |   |   |   |  
+Yes | email | Optional |   |   |  
 Yes | js | Optional | OK |   |  
 Yes | link | Optional | OK |   |  
 Yes | listcsv | Optional |   |   |  
@@ -117,7 +117,7 @@ Yes | lockrow | Optional | NOK | Yes | Working, but user is unable to unlock 
 Yes | order | Optional | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events | Popular |   |   |  
-Yes | pivot |   |   |   |  
+  | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
 Yes | update_col | Optional | NOK | Yes | User selection pop-up needs BS5 update, unable to select element. 
