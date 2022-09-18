@@ -117,7 +117,7 @@ Yes | lockrow | Optional | NOK | Yes | See element lockrow
 Yes | order | Optional | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events | Popular |   |   |  
-  | pivot |   |   |   |  
+ | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
 Yes | update_col | Optional | OK |   | Working, but needs BS5 update (PHP-eval & email not tested yet). 
