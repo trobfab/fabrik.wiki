@@ -47,7 +47,7 @@ Yes | ip | Optional | OK |   |  
 Yes | jdate | Required | OK |   | 
 Yes | jsperiodical | Optional |   |   |  
 Yes | link | Optional | OK |   |  
-Yes | lockrow | Optional | OK |   | See list lockrow plugin 
+Yes | lockrow | Optional | NOK | Yes | Working, but user is unable to unlock  
 Yes | notes | Optional |   |   |  
 Yes | password | Optional | OK |   |  
 Yes | picklist | Optional | OK |   |  
@@ -113,7 +113,7 @@ Yes | email | Optional |   |   |  
 Yes | js | Optional | OK |   |  
 Yes | link | Optional | OK |   |  
 Yes | listcsv | Optional |   |   |  
-Yes | lockrow | Optional | NOK | Yes | Working, but user is unable to unlock 
+Yes | lockrow | Optional | NOK | Yes | See element lockrow
 Yes | order | Optional | OK |   |  
 Yes | php | Popular | OK |   | working with default settings 
 Yes | php_events | Popular |   |   |  
