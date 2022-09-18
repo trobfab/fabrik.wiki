@@ -120,7 +120,7 @@ Yes | php_events | Popular |   |   |  
   | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
-Yes | update_col | Optional | NOK | Yes | User selection pop-up needs BS5 update, unable to select element. 
+Yes | update_col | Optional | OK |   | Working, but needs BS5 update (PHP-eval & email not tested yet). 
   | webservice |   |   |   |  
   | **Validationrule:** |   |   |   |  
   | akismet |   |   |   |  
