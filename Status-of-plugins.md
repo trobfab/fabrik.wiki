@@ -47,7 +47,7 @@ Yes | ip | Optional | OK |   |  
 Yes | jdate | Required | OK |   | 
 Yes | jsperiodical | Optional |   |   |  
 Yes | link | Optional | OK |   |  
-Yes | lockrow | Optional |   |   |  
+Yes | lockrow | Optional | OK |   | See list lockrow plugin 
 Yes | notes | Optional |   |   |  
 Yes | password | Optional | OK |   |  
 Yes | picklist | Optional | OK |   |  
