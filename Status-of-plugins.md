@@ -9,15 +9,15 @@ For some element plugins a valid default value must be set.
 In Fabrik4? | Plugin | Usability | Working | Issue | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
-Yes | content |   | OK |   | seems to be ok 
+Yes | content | Required | OK |   | seems to be ok 
   | **Cron:** |   |   |   |  
-Yes | email |   |   |   |  
+Yes | email | Popular |   |   |  
   | gcalsync |   |   |   |  
   | geocode |   |   |   |  
   | gmail |   |   |   |  
   | importcsv |   |   |   |  
   | notification |   |   |   |  
-Yes | php |   |   |   |  
+Yes | php | Popular |   |   |  
   | **Element:** |   |   |   |  
 Yes | access | Optional | OK |   | 
 No  | attending |   |   |   | JS console errors. Does not work in J!3. 
