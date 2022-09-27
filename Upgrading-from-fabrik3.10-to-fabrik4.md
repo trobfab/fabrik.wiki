@@ -18,3 +18,11 @@ The bootstrap classes have changed for BS5, however, we have added code to trans
 1. Live update: J!3 will be upgraded to J!4. After upgrade J!4 reports database warnings and errors. These will be repaired when fabrik4 is installed.
 1. Install fabrik4. This will take some time.
 1. In J!4 go to system-> manage -> extensions and only enable fabrik version 4.x plugins you need to use for your application. **Leave all fabrik version 3.10 (or lower) extensions and plugins disabled, because they may not work, are not supported and may cause warnings or errors.** 
+
+## After upgrading
+
+If you used a template before that was based on Protostar and BS2.3.2, this may no longer work as expected on J!4.x.
+You will need to modify your template based on Casiopeia and BS5 or use any other compatible template for J!4.x
+
+If you created custom views in components/views/list, components/views/form or components/views/details, these may no longer work on Fabrik4.x.
+You need to update you custom views according to the default bootstrap.
