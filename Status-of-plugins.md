@@ -120,7 +120,7 @@ Yes | php_events | Popular |   |   |  
   | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
-Yes | update_col | Optional | NOK | Yes | Working, but needs BS5 update (PHP-eval & email not tested yet). 
+Yes | update_col | Optional | OK |   | 
   | webservice |   |   |   |  
   | **Validationrule:** |   |   |   |  
   | akismet |   |   |   |  
