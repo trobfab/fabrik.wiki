@@ -27,7 +27,7 @@ The bootstrap classes have changed for BS5, however, we have added code to trans
 ## After upgrading
 
 If you used a template before that was based on Protostar and BS2.3.2, this may no longer work as expected on J!4.x.
-You will need to modify your template based on Casiopeia and BS5 or use any other compatible template for J!4.x
+You need to use Casiopeia or any other compatible template for J!4.x.
 
 If you created custom views in components/views/list, components/views/form or components/views/details, these may no longer work on Fabrik4.x.
 You need to update you custom views according to the default bootstrap.
