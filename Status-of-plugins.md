@@ -124,9 +124,9 @@ Yes | update_col | Optional | OK |   |
   | webservice |   |   |   |  
   | **Validationrule:** |   |   |   |  
   | akismet |   |   |   |  
-Yes | areuniquevalues | Popular |   |   |  
+Yes | areuniquevalues | Popular | OK |   |  
 Yes | emailexists | Optional |   |   |  
-Yes | isalphanumeric | Optional |   |   |  
+Yes | isalphanumeric | Optional | NOK | Yes | Does not work (does not generate warning). Tested on a field element set as text and set as integer. 
 Yes | isemail | Optional |   |   |  
 Yes | isgreaterorlessthan | Popular |   |   |  
 Yes | isiban | Optional |   |   |  
