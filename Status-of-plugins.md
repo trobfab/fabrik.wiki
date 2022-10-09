@@ -127,12 +127,12 @@ Yes | update_col | Optional | OK |   |
 Yes | areuniquevalues | Popular | OK |   |  
 Yes | emailexists | Optional | NOK | Yes | Tested with: Fail validation when email exists and User Element empty 
 Yes | isalphanumeric | Optional | OK |   |
-Yes | isemail | Optional |   |   |  
+Yes | isemail | Optional | OK |   |  
 Yes | isgreaterorlessthan | Popular | OK |   |  
-Yes | isiban | Optional |   |   |  
-Yes | isnot | Popular |   |   |  
+Yes | isiban | Optional | OK |   |  
+Yes | isnot | Popular | OK |   |  
 Yes | isnumeric | Optional | OK |   |  
-Yes | isuniquevalue | Popular |   |   |  
+Yes | isuniquevalue | Popular | NOK | Yes | Does not except any input. Tested with default setting 
 Yes | notempty | Popular | OK |   | ok with default settings
   | openprovider |   |   |   |  
 Yes | php | Optional | OK |   | ok with default settings
