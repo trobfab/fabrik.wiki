@@ -125,7 +125,7 @@ Yes | update_col | Optional | OK |   |
   | **Validationrule:** |   |   |   |  
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK |   |  
-Yes | emailexists | Optional |   |   |  
+Yes | emailexists | Optional | NOK | Yes | Tested with: Fail validation when email exists and User Element empty 
 Yes | isalphanumeric | Optional | OK |   |
 Yes | isemail | Optional |   |   |  
 Yes | isgreaterorlessthan | Popular | OK |   |  
