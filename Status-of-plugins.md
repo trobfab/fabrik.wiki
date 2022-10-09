@@ -107,7 +107,7 @@ Yes | upsert | Optional |   |   |  
 Yes | candeleterow | Popular | OK |   |  
 Yes | caneditrow | Popular | OK |   |  
 Yes | canviewrow | Popular | OK |   |  
-Yes | copy | Optional | NOK | Yes | Working, but when setting Default on Copy for element to yes we get 'default error' 
+Yes | copy | Optional | OK |   |  
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
 Yes | email | Optional |   |   |  
 Yes | js | Optional | OK |   |  
@@ -126,9 +126,9 @@ Yes | update_col | Optional | OK |   |
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK |   |  
 Yes | emailexists | Optional |   |   |  
-Yes | isalphanumeric | Optional | NOK | Yes | Does not work (does not generate warning). Tested on a field element set as text and set as integer. 
+Yes | isalphanumeric | Optional | OK |   |
 Yes | isemail | Optional |   |   |  
-Yes | isgreaterorlessthan | Popular |   |   |  
+Yes | isgreaterorlessthan | Popular | OK |   |  
 Yes | isiban | Optional |   |   |  
 Yes | isnot | Popular |   |   |  
 Yes | isnumeric | Optional | OK |   |  
