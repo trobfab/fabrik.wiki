@@ -132,7 +132,7 @@ Yes | isgreaterorlessthan | Popular | OK |   |  
 Yes | isiban | Optional | OK |   |  
 Yes | isnot | Popular | OK |   |  
 Yes | isnumeric | Optional | OK |   |  
-Yes | isuniquevalue | Popular | NOK | Yes | Does not except any input. Tested with default setting 
+Yes | isuniquevalue | Popular | OK |   | 
 Yes | notempty | Popular | OK |   | ok with default settings
   | openprovider |   |   |   |  
 Yes | php | Optional | OK |   | ok with default settings
