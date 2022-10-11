@@ -63,7 +63,7 @@ Yes | time | Optional | OK |   |  
 Yes | timer | Optional | OK |   | 
 Yes | timestamp | Optional | OK |   |  
 Yes | total | Optional | OK |   |  
-Yes | user | Optional | OK |   | Needs BS5 styling  
+Yes | user | Optional | OK |   |   
 Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to basic BS5 yes/no toggler 
