@@ -141,7 +141,7 @@ Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
   | **Visualization:** |   |   |   |  
   | approvals |   |   |   |  
-Yes | calendar | Optional |   |   |  
+  | calendar |   |   |   |  
   | chart |   |   |   |  
   | coverflow |   |   |   |  
 Yes | fullcalendar | Optional | OK |   |  maybe some styling missing
