@@ -20,9 +20,9 @@ Yes | email | Popular |   |   |  
 Yes | php | Popular |   |   |  
   | **Element:** |   |   |   |  
 Yes | access | Optional | OK |   | 
-No  | attending |   |   |   | JS console errors. Does not work in J!3. 
+No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
 Yes | birthday | Optional | OK |   |  
-No  | button |   |   |   | Does not work in J!3 
+No  | button |   |   |   | Does not work in Fabrik 3.10 
 Yes | calc | Popular | OK |   | working: code, placeholders, ajax calc
 Yes | captcha | Optional | OK |   | BS5 Updated. Didn't check working, but should be ok.
 Yes | cascadingdropdown | Popular | OK |  | Working as dropdown, checkboxes, radios and autocomplete.
@@ -74,7 +74,7 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
 Yes | autofill | Popular | NOK | Yes | Working, but keeps asking for confirmation when set to yes. 
   | clone |   |   |   |  
 Yes | comment | Optional | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
-No  | confirmation |   |   |   | Re-edit does not work in J!3
+No  | confirmation |   |   |   | Re-edit does not work in Fabrik 3.10
 Yes | consent | Optional |   |   |  
 Yes | email | Optional | OK |   | (incl. PDF attachment, send to group) 
   | exif |   |   |   |  
@@ -108,7 +108,7 @@ Yes | candeleterow | Popular | OK |   |  
 Yes | caneditrow | Popular | OK |   |  
 Yes | canviewrow | Popular | OK |   |  
 Yes | copy | Optional | OK |   |  
- ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in J!3 
+ ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in Fabrik 3.10 
 Yes | email | Optional |   |   |  
 Yes | js | Optional | OK |   |  
 Yes | link | Optional | OK |   |  
@@ -141,7 +141,7 @@ Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
   | **Visualization:** |   |   |   |  
   | approvals |   |   |   |  
-  | calendar |   |   |   |  
+  | calendar |   |   |   | Not supported in Fabrik 3.10 
   | chart |   |   |   |  
   | coverflow |   |   |   |  
 Yes | fullcalendar | Optional | OK |   |  maybe some styling missing
