@@ -6,7 +6,7 @@ Prerequisites: PHP8.1 and minimum J4.2.
 
 You download the current install package [here](https://skurvishenterprises.com/fabrik/dist/pkg_fabrik_4.0alpha1.zip). Please note, this package is in excess of 80MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M.
 
-Please report any issues, errors, bugs, etc. in the issues section of this github repo.
+Please report any issues, errors, bugs, etc. in the [issues section](https://github.com/joomlahenk/fabrik/issues) of this github repo.
 
 Not all plugins have been tested. Those that have and appear to be working are included in the install package. We ask you limit your testing to these plugins for now. Below is a list of the plugins that are included:
 
