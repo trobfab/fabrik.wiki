@@ -71,7 +71,7 @@ Yes | yesno | Popular | NOK |   | Needs work in formatting. Should change to ba
   | **Form:** |   |   |   |  
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
-Yes | autofill | Popular | NOK | Yes | Working, but keeps asking for confirmation when set to yes. 
+Yes | autofill | Popular | OK |   | Working, but keeps asking for confirmation when set to yes, same as in Fabrik 3.10. 
   | clone |   |   |   |  
 Yes | comment | Optional | OK |   |  Tested for "Local commenting" only, other "Comment types" may be outdated
 No  | confirmation |   |   |   | Re-edit does not work in Fabrik 3.10
