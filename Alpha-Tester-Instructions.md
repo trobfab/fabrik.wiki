@@ -10,7 +10,7 @@ You can download the current install package [here](https://skurvishenterprises.
 
 Please report any issues, errors, bugs, etc. in the [issues section](https://github.com/joomlahenk/fabrik/issues) of this github repo.
 
-Not all plugins have been tested. Those that have and appear to be working are included in the install package. We ask you limit your testing to these plugins for now. Below is a list of the plugins that are included:
+Not all plugins have been tested. Those that have and appear to be working are included in the install package. We ask you to limit your testing to these plugins for now. Below is a list of the plugins that are included:
 
 **Element**: calc, cascadingdropdown, checkbox, colourpicker, databasejoin, date, display, dropdown, field, fileupload, googlemap, image, internalid, jdate, link, radiobutton, textarea, user
 
