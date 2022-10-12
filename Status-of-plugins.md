@@ -11,13 +11,13 @@ In Fabrik4? | Plugin | Usability | Working | Issue | Description
   | community |   |   |   |  
 Yes | content | Required | OK |   | seems to be ok 
   | **Cron:** |   |   |   |  
-Yes | email | Popular |   |   |  
+Yes | email | Popular |  ok |   |  
   | gcalsync |   |   |   |  
   | geocode |   |   |   |  
   | gmail |   |   |   |  
   | importcsv |   |   |   |  
   | notification |   |   |   |  
-Yes | php | Popular |   |   |  
+Yes | php | Popular |  ok |   |  
   | **Element:** |   |   |   |  
 Yes | access | Optional | OK |   | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
