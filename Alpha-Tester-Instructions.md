@@ -26,4 +26,6 @@ Not all plugins have been tested. Those that have and appear to be working are i
 
 In addition the Fabrik form and list modules are included.
 
+**NOTE**: Items above denoted with ** are not currently installed when you install the package. The elements zip files are in the package so for the moment unzip the package and install the missing ones manually from the packages folder. Will correct this in alpha2.
+
 Good luck, and once again thank you for helping the Fabrik project.
