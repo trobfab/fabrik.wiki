@@ -12,15 +12,15 @@ Please report any issues, errors, bugs, etc. in the [issues section](https://git
 
 Not all plugins have been tested. Those that have and appear to be working are included in the install package. We ask you to limit your testing to these plugins for now. Below is a list of the plugins that are included:
 
-**Element**: calc, cascadingdropdown**, checkbox, colourpicker**, databasejoin, date, display**, dropdown, field, fileupload**, googlemap**, image**, internalid, jdate, link**, radiobutton**, textarea, user**
+**Element**: calc, cascadingdropdown, checkbox, colourpicker, databasejoin, date, display, dropdown, field, fileupload, googlemap, image, internalid, jdate, link, lockrow, radiobutton, textarea, user
 
 **Form**: email, php, redirect
 
-**List**: copy, php
+**List**: copy, lockrow, php
 
 **Cron**: email, php
 
-**Validation**: isemail**, isgreaterorlessthan**, notempty, php
+**Validation**: isemail, isgreaterorlessthan, notempty, php
 
 **Visualization**: fullcalendar, googlemap
 
