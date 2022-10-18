@@ -142,6 +142,7 @@ Yes | userexists | Optional |   |   |  
   | **Visualization:** |   |   |   |  
   | approvals |   |   |   |  
   | calendar |   |   |   |  Not supported in Fabrik 3.10 
+  | calendar |   |   |   |  Not supported in Fabrik 3.10
   | chart |   |   |   |  
   | coverflow |   |   |   |  
 Yes | fullcalendar | Optional | OK |   |  maybe some styling missing
