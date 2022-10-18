@@ -141,7 +141,6 @@ Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
   | **Visualization:** |   |   |   |  
   | approvals |   |   |   |  
-  | calendar |   |   |   |  Not supported in Fabrik 3.10 
   | calendar |   |   |   |  Not supported in Fabrik 3.10
   | chart |   |   |   |  
   | coverflow |   |   |   |  
