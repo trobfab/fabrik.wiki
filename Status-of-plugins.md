@@ -10,7 +10,10 @@ In Fabrik4? | Plugin | Usability | Working | Issue | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content | Required | OK |   | seems to be ok 
-  | **Cron:** |   |   |   |  
+## **Cron:**
+
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok |   |  
   | gcalsync |   |   |   |  
   | geocode |   |   |   |  
@@ -18,7 +21,10 @@ Yes | email | Popular |  ok |   |  
   | importcsv |   |   |   |  
   | notification |   |   |   |  
 Yes | php | Popular |  ok |   |  
-  | **Element:** |   |   |   |  
+## **Element:** 
+
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
 Yes | access | Optional | OK |   | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
 Yes | birthday | Optional | OK |   |  
@@ -68,7 +74,9 @@ Yes | usergroup | Optional | OK |   |  
 Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | OK |   | I is now a basic BS5 yes/no toggler. 
   | youtube |   |   |   |  
-  | **Form:** |   |   |   |  
+## **Form:**
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
 Yes | autofill | Popular | OK |   | Working, but keeps asking for confirmation when set to yes, same as in Fabrik 3.10. 
@@ -102,7 +110,10 @@ Yes | redirect | Required  | OK |   | Seems to work OK. 
   | twitter |   |   |   |  
 Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
-  | **List:** |   |   |   |  
+## **List:**
+
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
   | article |   |   |   |  
 Yes | candeleterow | Popular | OK |   |  
 Yes | caneditrow | Popular | OK |   |  
@@ -122,7 +133,9 @@ Yes | php_events | Popular |   |   |  
   | radius_search |   |   |   |  
 Yes | update_col | Optional | OK |   | 
   | webservice |   |   |   |  
-  | **Validationrule:** |   |   |   |  
+## **Validationrule:**
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK |   |  
 Yes | emailexists | Optional | NOK | Yes | Tested with: Fail validation when email exists and User Element empty 
@@ -139,7 +152,9 @@ Yes | php | Optional | OK |   | ok with default settings
 Yes | regex | Optional |   |   |  
 Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
-  | **Visualization:** |   |   |   |  
+## **Visualization:**
+In Fabrik4? | Plugin | Usability | Working | Issue | Description
+-- | -- | -- | -- | -- | --
   | approvals |   |   |   |  
   | calendar |   |   |   |  Not supported in Fabrik 3.10
   | chart |   |   |   |  
