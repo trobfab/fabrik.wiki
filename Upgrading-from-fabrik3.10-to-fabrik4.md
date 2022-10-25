@@ -3,6 +3,8 @@
 * Joomla 4.2
 * PHP 8.1 
 
+If you are upgrading please mention it in any issue (add the corresponding label) and test if it's also an issue in a vanilla J!4/F4 installation.
+
 ## Things that users should check before they do their upgrade.
 
 Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4) . As long as you are J3.10+ you must make these adjustments prior to upgrading to J4.
