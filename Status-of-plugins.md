@@ -8,13 +8,13 @@
 **For some element plugins a valid default value must be set.**
 
 ## **Misc**
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content | Required | OK |   | seems to be ok 
 ## **Cron:**
 
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok |   |  
   | gcalsync |   |   |   |  
@@ -77,7 +77,7 @@ Yes | viewlevel | Optional | OK |   |  
 Yes | yesno | Popular | OK |   | I is now a basic BS5 yes/no toggler. 
   | youtube |   |   |   |  
 ## **Form:**
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
@@ -114,7 +114,7 @@ Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
 ## **List:**
 
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | article |   |   |   |  
 Yes | candeleterow | Popular | OK |   |  
@@ -136,7 +136,7 @@ Yes | php_events | Popular |   |   |  
 Yes | update_col | Optional | OK |   | 
   | webservice |   |   |   |  
 ## **Validationrule:**
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK |   |  
@@ -155,7 +155,7 @@ Yes | regex | Optional |   |   |  
 Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
 ## **Visualization:**
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | approvals |   |   |   |  
   | calendar |   |   |   |  Not supported in Fabrik 3.10
