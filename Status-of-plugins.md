@@ -25,7 +25,7 @@ Yes | email | Popular |  ok | Yes  |  
 Yes | php | Popular |  ok | Yes  |  
 ## **Element:** 
 
-In Fabrik4? | Plugin | Usability | Working | Issue | Description
+In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
 Yes | access | Optional | OK | Yes  | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
