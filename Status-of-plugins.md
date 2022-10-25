@@ -3,9 +3,11 @@
 </head>
 
 <body>
-A list of tested plugins, working/not working. 
-For some element plugins a valid default value must be set.
 
+**A list of tested plugins, working/not working.**  
+**For some element plugins a valid default value must be set.**
+
+## **Misc**
 In Fabrik4? | Plugin | Usability | Working | Issue | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
