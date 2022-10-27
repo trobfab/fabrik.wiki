@@ -2,7 +2,10 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 Instructions updated for Alpha3
 
-During this initial phase we would prefer if you did your testing on a vanilla version of J!4, i.e. not a J!3 upgrade to J!4. We would prefer not to have to deal with upgrade issues just yet, nor complex existing Fabrik applications. We will let you know when we are ready for this.
+During this initial phase we would prefer if you did your testing on a vanilla version of J!4.
+
+We are also ready for testing a J!3 upgrade to J!4. However we would prefer not to have to deal with complex existing Fabrik applications just yet.
+See [this page](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade.
 
 Prerequisites: PHP8.1 and minimum J4.2. 
 
