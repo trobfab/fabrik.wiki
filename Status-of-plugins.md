@@ -158,7 +158,7 @@ Yes | userexists | Optional |   |   |  
 In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
 -- | -- | -- | -- | -- | --
   | approvals |   |   |   |  
-  | calendar |   |   |   |  Not supported in Fabrik 3.10
+  | calendar |   |   |   |  Deprecated in Fabrik 3.10
   | chart |   |   |   |  
   | coverflow |   |   |   |  
 Yes | fullcalendar | Optional | OK | Yes  |  maybe some styling missing
