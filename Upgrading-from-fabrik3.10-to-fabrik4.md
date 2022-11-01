@@ -11,10 +11,6 @@ Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Poten
 
 Element advanced php code needs to have proper namespace use statements such as use Joomla\CMS\Factory; There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1.
 
-If you have installed any plugin(s) that create additional database table(s), then check if these table(s) are available in the J!3 database. You will need phpMyAdmin for that. The table(s) and columns in the table(s) for a plugin that you installed, may not be created if you did not use the plugin i.e. stored a record. So make sure you used these plugins or uninstall them before you do the upgrade. You will not be able to install fabrik 4 if a table or a column for a plugin is missing. Currently the following plugins create additional tables: 
-* Element plugins: rating, sequence, thumbs.
-* Form plugins: comment, consent, log, notification, subscriptions
-
 The bootstrap classes have changed for BS5, however, we have added code to transpose your existing classes, either input-xx, spanx or col-md, to the new classes on the fly so you do not need to change them prior to upgrading. Also, whenever you edit an element that has a bootstrap class associated with it, it will be updated on save to the new class.
 
 ## Steps to upgrade
