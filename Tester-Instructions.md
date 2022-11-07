@@ -21,4 +21,6 @@ Please report any issues, errors, bugs, etc. in the [issues section](https://git
 
 Not all plugins have been tested. Those that have and appear to be working are included in the install package. Please review the detailed plugin status here: [Plugin Status](https://github.com/joomlahenk/fabrik/wiki/Status-of-plugins)
 
+Once we have created a fix for your issue you can test it followin the instructions [here.](https://github.com/joomlahenk/fabrik/wiki/Testing-a-fix)
+
 Good luck, and once again thank you for helping the Fabrik project.
