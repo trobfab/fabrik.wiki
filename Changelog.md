@@ -1,5 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
-11/6/22 [Issue #486](https://github.com/joomlahenk/fabrik/issues/486), Responsive CSS for List column visibility  
-11/6/22 [Issue #489](https://github.com/joomlahenk/fabrik/issues/489), fabrik hangs when saving element structure change.  
-**11/6/2022 Beta1 release**
+2022-11-07 [Issue #503](https://github.com/joomlahenk/fabrik/issues/503), Toggle list columns (PR [#504](https://github.com/joomlahenk/fabrik/pull/504), [#505](https://github.com/joomlahenk/fabrik/pull/505) )  
+2022-11-07 [Issue #494](https://github.com/joomlahenk/fabrik/issues/494), Fail/success icon position in ajax validations, failed validation indication on group tabs in bootstrap_tabs (PR [#502](https://github.com/joomlahenk/fabrik/pull/502) )   
+2022-11-06 [Issue #486](https://github.com/joomlahenk/fabrik/issues/486), Responsive CSS for List column visibility  
+2022-11-06 [Issue #489](https://github.com/joomlahenk/fabrik/issues/489), fabrik hangs when saving element structure change.  
+**2022-11-06 Beta1 release**
