@@ -8,4 +8,5 @@ We assume that you know how to edit/change files on your system. If you do not t
 1. Once the file opens look for the copy raw contents button to the far right of the header immediately above the code. Click on this button. You now have the updated contents of the file. 
 1. Using whatever process you use to change the files on your host system replace the contents of the file on your host with the contents in the copy buffer and save the changes.
 1. Repeat for each file that was changed by the PR.  
+
 This process does not work that well for minified javascript files. To test a change to a javascript file update the non-minified file and then turn on fabrik debug. In the admin interface go to the Fabrik Home page. Click on the Options button, then the Debug tab, and select Debug JS from the dropdown. Save the changes then test the issue to see if it has been resolved. The minified version of the javascript file will be in the next release.
