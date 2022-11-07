@@ -11,7 +11,11 @@ Prerequisites: PHP8.1 and J4.2.
 
 Front end testing templates were Cassiopeia and to a lesser extent Helix Ultimate. Admin testing template on Atum. At this time we do not want to get into any issues with other templates.
 
-You can download the current install package [here](https://skurvishenterprises.com/fabrik/downloads/pkg_fabrik_4.0beta1.zip). Please note, this package is in excess of 80MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M.
+**You can download the current install package here** (https://skurvishenterprises.com/fabrik/downloads/pkg_fabrik_4.0beta1.zip).  
+
+Please note, this package is in excess of 80MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M.
+
+**DON'T try to install a zip directly created from GitHub, it's not installable!**
 
 Please report any issues, errors, bugs, etc. in the [issues section](https://github.com/joomlahenk/fabrik/issues) of this github repo.
 
