@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-11-09 [Issue #347](https://github.com/joomlahenk/fabrik/issues/347), Access protection for "Reset Fabrik" (PR [#516](https://github.com/joomlahenk/fabrik/pull/516) )  
 2022-11-07 [Issue #503](https://github.com/joomlahenk/fabrik/issues/503), Toggle list columns (PR [#504](https://github.com/joomlahenk/fabrik/pull/504), [#505](https://github.com/joomlahenk/fabrik/pull/505) )  
 2022-11-07 [Issue #494](https://github.com/joomlahenk/fabrik/issues/494), Fail/success icon position in ajax validations, failed validation indication on group tabs in bootstrap_tabs (PR [#502](https://github.com/joomlahenk/fabrik/pull/502) )   
 2022-11-06 [Issue #486](https://github.com/joomlahenk/fabrik/issues/486), Responsive CSS for List column visibility  
