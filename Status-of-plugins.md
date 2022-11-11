@@ -8,13 +8,13 @@
 **For some element plugins a valid default value must be set.**
 
 ## **Misc**
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content | Required | OK | YES  | seems to be ok 
 ## **Cron:**
 
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description 
 -- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok | Yes  |  
   | gcalsync |   |   |   |  
@@ -25,7 +25,7 @@ Yes | email | Popular |  ok | Yes  |  
 Yes | php | Popular |  ok | Yes  |  
 ## **Element:** 
 
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
 Yes | access | Optional | OK | Yes  | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
@@ -77,7 +77,7 @@ Yes | viewlevel | Optional | OK | Yes  |  
 Yes | yesno | Popular | OK | Yes  | I is now a basic BS5 yes/no toggler. 
   | youtube |   |   |   |  
 ## **Form:**
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
@@ -114,7 +114,7 @@ Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
 ## **List:**
 
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | article |   |   |   |  
 Yes | candeleterow | Popular | OK | Yes  |  
@@ -122,7 +122,7 @@ Yes | caneditrow | Popular | OK | Yes  |  
 Yes | canviewrow | Popular | OK | Yes  |  
 Yes | copy | Optional | OK | Yes  |  
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in Fabrik 3.10 
-Yes | email | Optional |   |   |  
+Yes | email | Optional | NOK|   |  Router issues
 Yes | js | Optional | OK | Yes  |  
 Yes | link | Optional | OK | Yes  |  
 Yes | listcsv | Optional |   |   |  
@@ -136,7 +136,7 @@ Yes | php_events | Popular |   |   |  
 Yes | update_col | Optional | OK | Yes  | 
   | webservice |   |   |   |  
 ## **Validationrule:**
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK | Yes  |  
@@ -155,7 +155,7 @@ Yes | regex | Optional |   |   |  
 Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
 ## **Visualization:**
-In Fabrik4? | Plugin | Usability | Working | Alpha3? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | approvals |   |   |   |  
   | calendar |   |   |   |  Deprecated in Fabrik 3.10
