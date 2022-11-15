@@ -1,6 +1,6 @@
 Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
-Please note, at this time the only means of upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. Attempting to update directly from git will fail.
+**Please note**, at this time the only means of upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. Attempting to update directly from git will fail.
 
 Instructions updated for Beta1
 
