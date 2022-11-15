@@ -1,3 +1,5 @@
+Fabrik can only be upgraded through the package installation. Do not attempt to update directly from git.
+
 ## Fabrik 4.0 requirements. ##
 
 * Joomla 4.2
