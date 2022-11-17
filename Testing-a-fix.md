@@ -1,3 +1,3 @@
 As we fix issues we may ask you to test the fix, or you will want to update your system with the fix until such time as the fix is released in a package. We will likely post a zip file of the changed files to your issue, you will simply unzip it into your root directory. Only the changed files will be included.
 
-Shortly we will be providing a cumulative zip file of all changed files since the release of a package. This is a work in progress, more news shortly.
+Alternatively, you can install the cumulative update zip from our download server. A link to this file will be included in the changelog wiki.
