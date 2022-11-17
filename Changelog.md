@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-11-17 [Issue #531](https://github.com/joomlahenk/fabrik/issues/531) Undefined method in Captcha plugin
 2022-11-12 [Issue #494](https://github.com/joomlahenk/fabrik/issues/494) and [Issue #519](https://github.com/joomlahenk/fabrik/issues/519]), Axjax validation icons, time element dropdown, time element php8 fix (PR [#520](https://github.com/joomlahenk/fabrik/pull/520) PR [#523](https://github.com/joomlahenk/fabrik/pull/523) )  
 2022-11-11 [Issue #503](https://github.com/joomlahenk/fabrik/issues/503), List buttons alignment (PR [#517](https://github.com/joomlahenk/fabrik/pull/517) )  
 2022-11-09 [Issue #347](https://github.com/joomlahenk/fabrik/issues/347), Access protection for "Reset Fabrik" (PR [#516](https://github.com/joomlahenk/fabrik/pull/516) )  
