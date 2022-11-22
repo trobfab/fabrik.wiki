@@ -1,4 +1,8 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
+
+2022-11-22 [Issue #549](https://github.com/joomlahenk/fabrik/issues/549) Plus sign wrong color in filters dialog  
+2022-11-19 [Issue #543](https://github.com/joomlahenk/fabrik/issues/543) Up/Down arraows Missing  
+2022-11-19 [Issue #540](https://github.com/joomlahenk/fabrik/issues/540) Deprecated errors in Birthday Element  
  
 Link to cumulative [update file](https://skurvishenterprises.com/fabrik/downloads/cumulative_11_17_2022.zip) Unzip this file into your web root.  
 
