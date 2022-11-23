@@ -1,12 +1,10 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+**2022-11-23 Beta2 Release**  
 2022-11-23 [Issue #547](https://github.com/joomlahenk/fabrik/issues/546) & [Issue #546](https://github.com/joomlahenk/fabrik/issues/547) Updating to Beta1 causes sql errors  
 2022-11-22 [Issue #549](https://github.com/joomlahenk/fabrik/issues/549) Plus sign wrong color in filters dialog  
 2022-11-19 [Issue #543](https://github.com/joomlahenk/fabrik/issues/543) Up/Down arraows Missing  
 2022-11-19 [Issue #540](https://github.com/joomlahenk/fabrik/issues/540) Deprecated errors in Birthday Element  
- 
-Link to cumulative [update file](https://skurvishenterprises.com/fabrik/downloads/cumulative_11_17_2022.zip) Unzip this file into your web root.  
-
 2022-11-17 [Issue #531](https://github.com/joomlahenk/fabrik/issues/531) Undefined method in Captcha plugin  
 2022-11-13 [Issue #501](https://github.com/joomlahenk/fabrik/issues/501)    Advanced search strange layout after re-opening   (PR [#526](https://github.com/joomlahenk/fabrik/pull/526))   
 2022-11-13 Typo in Googlemap viz (coords in viz missing), deprecated warning in Googlemaps element (PR [#525](https://github.com/joomlahenk/fabrik/pull/525))    
