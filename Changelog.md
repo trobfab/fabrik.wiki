@@ -1,5 +1,11 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+**2022-11-26** Beta2a Release  
+2022-11-26 Multiple issues - SQL Update problems with Beta2.  
+2022-11-26 [Issue #507](https://github.com/joomlahenk/fabrik/issues/507) Block user input on front end until Fabrik is loaded.  
+2022-11-26 [Issue #560](https://github.com/joomlahenk/fabrik/issues/560) Upgrade F4-F4 should not delete the library.  
+2022-11-26 [Issue #558](https://github.com/joomlahenk/fabrik/issues/558) Null date value. 
+2022-11-24 [Issue #540](https://github.com/joomlahenk/fabrik/issues/540) Deprecated warning in Birthday element  
 **2022-11-23 Beta2 Release**  
 2022-11-23 [Issue #547](https://github.com/joomlahenk/fabrik/issues/546) & [Issue #546](https://github.com/joomlahenk/fabrik/issues/547) Updating to Beta1 causes sql errors  
 2022-11-22 [Issue #549](https://github.com/joomlahenk/fabrik/issues/549) Plus sign wrong color in filters dialog  
