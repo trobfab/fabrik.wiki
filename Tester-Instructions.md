@@ -2,7 +2,7 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 **Please note**, at this time the only means of upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. Attempting to update directly from git will fail.
 
-Instructions updated for Beta2b
+Instructions updated for Beta2c
 
 We are ready for testing a J!3 upgrade to J!4. However we would prefer not to have to deal with complex existing Fabrik applications just yet.
 See [this page](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade.
