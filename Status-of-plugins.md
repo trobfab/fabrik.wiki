@@ -140,7 +140,7 @@ Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 -- | -- | -- | -- | -- | --
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK | Yes  |  
-Yes | emailexists | Optional | NOK | Yes | Tested with: Fail validation when email exists and User Element empty 
+Yes | emailexists | Optional | OK | Yes |  
 Yes | isalphanumeric | Optional | OK | Yes  |
 Yes | isemail | Optional | OK | Yes  |  
 Yes | isgreaterorlessthan | Popular | OK | Yes  |  
