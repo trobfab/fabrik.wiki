@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+**2022-22-27 Beta2c Release**  
 2022-11-27 [Issue #565](https://github.com/joomlahenk/fabrik/issues/565) Remove old F3 update sql files so they do not run during install  
 2022-11-27 [Issue #533](https://github.com/joomlahenk/fabrik/issues/533) Add email exists validation  
 2022-11-27 [Issue #539](https://github.com/joomlahenk/fabrik/issues/539) Unable to import from CSV  
