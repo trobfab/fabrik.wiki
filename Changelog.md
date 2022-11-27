@@ -1,5 +1,8 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-11-27 [Issue #539](https://github.com/joomlahenk/fabrik/issues/539) Unable to import from CSV  
+
+**2022-11-26 Beta2b Release**  
 2022-11-26 [Issue #561](https://github.com/joomlahenk/fabrik/issues/561) Comments plugin shows database warning.  
 
 **2022-11-26 Beta2a Release**  
