@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-11-28 [Issue #566](https://github.com/joomlahenk/fabrik/issues/566) Form Comment plugin call to member function getTableColumns on null  
 2022-11-28 [Issue #569](https://github.com/joomlahenk/fabrik/issues/569) Error installing on J4 that did not have F! installed.  
 
 **2022-22-27 Beta2c Release**  
