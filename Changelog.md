@@ -1,6 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
-2022-11-30 Change fabrikar.com help links to https  
+2022-11-30 [Issue #574](https://github.com/joomlahenk/fabrik/issues/574) Class 'BaseController' not found  
+2022-11-30 [Issue #572](https://github.com/joomlahenk/fabrik/issues/572) Change fabrikar.com help links to https  
 2022-11-29 [Issue #543](https://github.com/joomlahenk/fabrik/issues/543) [Issue #544](https://github.com/joomlahenk/fabrik/issues/544) List filter layout  
 2022-11-29 [Issue #563](https://github.com/joomlahenk/fabrik/issues/563) Clear filter for search all   
 2022-11-29 [Issue #537](https://github.com/joomlahenk/fabrik/issues/537) BS5 markup for radio button groups  
