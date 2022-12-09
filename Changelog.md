@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
   
+2022-12-09 [53564](https://fabrikar.com/forums/index.php?threads/birthday-element-error-php8.53564/) PHP8 Error in Birthday element  
 2022-12-08 [Issue #585](https://github.com/joomlahenk/fabrik/issues/585) Saving an element shows empty green error message  
 
 **2022-12-02 Beta3 Release**  
