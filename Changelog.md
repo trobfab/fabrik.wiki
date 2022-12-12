@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-12-12 [Issue #583](https://github.com/joomlahenk/fabrik/issues/583) Creating a list based on a view misses table name  
 2022-12-10 [Issue #576](https://github.com/joomlahenk/fabrik/issues/576) Finish publishing date cannot be cleared in forms and visualizations  
 2022-12-10 [Issue #589](https://github.com/joomlahenk/fabrik/issues/589) Advanced search in admin needs BS5 styling    
 2022-12-09 [Issue #577](https://github.com/joomlahenk/fabrik/issues/577) Unpublished list cannot be edited  
