@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-12-14 [Issue #530](https://github.com/joomlahenk/fabrik/issues/530) Googlemap element works in list, not in form  
 2022-12-14 [Issue #500](https://github.com/joomlahenk/fabrik/issues/500) Advanced search produces an error  
 2022-12-12 [Issue #583](https://github.com/joomlahenk/fabrik/issues/583) Creating a list based on a view misses table name  
 2022-12-11 [Issue #548](https://github.com/joomlahenk/fabrik/issues/548) Clearing a partially saved form leads to error 0  
