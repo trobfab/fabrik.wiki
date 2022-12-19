@@ -1,5 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-12-18 [Issue #594](https://github.com/joomlahenk/fabrik/issues/594) Install fail: BLOB, TEXT, GEOMETRY or JSON column 'default' can't have a default value  
+2022-12-16 [Issue #548](https://github.com/joomlahenk/fabrik/issues/548) Save part-edited records Form leads to error 0 on clear  
 2022-12-14 [Issue #535](https://github.com/joomlahenk/fabrik/issues/535) Calc element not rendering HTML  
 2022-12-14 [Issue #588](https://github.com/joomlahenk/fabrik/issues/588) List filter not working in Admin (also site)  
 2022-12-14 [Issue #530](https://github.com/joomlahenk/fabrik/issues/530) Googlemap element works in list, not in form  
