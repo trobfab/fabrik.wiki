@@ -1,5 +1,10 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
+2022-12-20 [Issue #598](https://github.com/joomlahenk/fabrik/issues/598) Error in sql update file for fabrik_cron    
+2022-12-20 [Issue #599] (https://github.com/joomlahenk/fabrik/issues/599) JSON string broken if "params" fields of the database tables fabrik_lists or fabrik_forms is too long  
+2022-12-20 [Issue #598](https://github.com/joomlahenk/fabrik/issues/598) Class Factory not found  
+2022-12-19 [Issue #586](https://github.com/joomlahenk/fabrik/issues/586) Can't delete row from list  
+
 **2022-12-19 Beta4 Release**  
 2022-12-18 [Issue #594](https://github.com/joomlahenk/fabrik/issues/594) Install fail: BLOB, TEXT, GEOMETRY or JSON column 'default' can't have a default value  
 2022-12-16 [Issue #548](https://github.com/joomlahenk/fabrik/issues/548) Save part-edited records Form leads to error 0 on clear  
