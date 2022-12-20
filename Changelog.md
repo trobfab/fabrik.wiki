@@ -1,7 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
 
 2022-12-20 [Issue #598](https://github.com/joomlahenk/fabrik/issues/598) Error in sql update file for fabrik_cron    
-2022-12-20 [Issue #599] (https://github.com/joomlahenk/fabrik/issues/599) JSON string broken if "params" fields of the database tables fabrik_lists or fabrik_forms is too long  
+2022-12-20 [Issue #599](https://github.com/joomlahenk/fabrik/issues/599) JSON string broken if "params" fields of the database tables fabrik_lists or fabrik_forms is too long  
 2022-12-20 [Issue #598](https://github.com/joomlahenk/fabrik/issues/598) Class Factory not found  
 2022-12-19 [Issue #586](https://github.com/joomlahenk/fabrik/issues/586) Can't delete row from list  
 
