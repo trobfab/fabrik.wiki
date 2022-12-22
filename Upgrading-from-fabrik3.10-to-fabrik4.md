@@ -37,10 +37,10 @@ Enable Joomla's "System Debug" to get the error stack on php errors.
 Check in your browser dev tools for JS errors.
 
 Set Joomla's "Error Reporting" to get errors, warning, notices.
-Keep in mind that thoese informations are helpful for debugging but they will break JSON responses. So you may get sticky spinners in popup forms, ajax updates/calculations etc. In these cases you will find the informations in your browser's network respond.
+Keep in mind that those informations are helpful for debugging but they will break JSON responses. So you may get sticky spinners in popup forms, ajax updates/calculations etc. In these cases you will find the informations in your browser's network respond.
 
 Please make sure that your custom code is correct, i.e. running on Fabrik3 (with latest Fabrik3 GitHub update) under PHP8.1, then adapted for J!4, Fabrik4, before creating issues.  
-And please mention in your issues any setups which are not the default ones.
+And please mention in your issues any setups which are not the default ones ("How to reproduce").
 
 ## After upgrading
 
