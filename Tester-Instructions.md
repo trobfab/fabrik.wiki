@@ -4,7 +4,7 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 Instructions updated for **Beta4b** 
 
-We are ready for testing a J!3 upgrade to J!4. However we would prefer not to have to deal with complex existing Fabrik applications just yet.
+We are ready for testing a J!3 upgrade to J!4.  
 See [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade. **There are important prerequisites documented in this article so please review thoroughly prior to attempting an upgrade.** 
 
 For general hints on custom PHP code in J!4/Fabrik4 see also [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4).  
