@@ -31,6 +31,16 @@ The bootstrap classes have changed for BS5, however, we have added code to trans
 1. Install Fabrik4 from the install package. Do not attempt to upgrade Fabrik via the J! updater. This will take some time.
 1. In J!4 go to system-> manage -> extensions and only enable fabrik version 4.x plugins you need to use for your application. **Leave all fabrik version 3.10 (or lower) extensions and plugins disabled, because they may not work, are not supported and may cause warnings or errors.** 
 
+## Debugging  
+
+Enable Joomla's "System Debug" to get the error stack on php errors.
+Check in your browser dev tools for JS errors.
+
+Set Joomla's "Error Reporting" to get errors, warning, notices.
+Keep in mind that thoese informations are helpful for debugging but they will break JSON responses. So you may get sticky spinners in popup forms, ajax updates/calculations etc. In these cases you will find the informations in your browser's network respond.
+
+Please make sure that your custom code is correct, i.e. running on Fabrik3 (with latest Fabrik3 GitHub update) under PHP8.1, then adapted for J!4, Fabrik4, before creating issues.
+
 ## After upgrading
 
 If you used a template before that was based on Protostar and BS2.3.2, this may no longer work as expected on J!4.x.
