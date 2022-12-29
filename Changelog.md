@@ -1,5 +1,6 @@
-Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.
+Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2022-12-24 [Issue #528](https://github.com/joomlahenk/fabrik/issues/528) Delete not working in row if list actions rendered as dropdown  
 **2022-12-20 Beta4b Release**  
 2022-12-20 [Issue #598](https://github.com/joomlahenk/fabrik/issues/598) Error in sql update file for fabrik_cron    
 2022-12-20 [Issue #599](https://github.com/joomlahenk/fabrik/issues/599) JSON string broken if "params" fields of the database tables fabrik_lists or fabrik_forms is too long  
