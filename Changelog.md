@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-01-05 [Issue #609](https://github.com/joomlahenk/fabrik/issues/609) List module "Show intro" setting   
 2023-01-05 [Issue #606](https://github.com/joomlahenk/fabrik/issues/606) Remove hardcoded bootstrap list template (but div template needs still BS5 styling)   
 2023-01-05 [Issue #607](https://github.com/joomlahenk/fabrik/issues/607) Trim whitespace from group column widths  
 2022-12-24 [Issue #528](https://github.com/joomlahenk/fabrik/issues/528) Delete not working in row if list actions rendered as dropdown
