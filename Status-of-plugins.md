@@ -30,7 +30,7 @@ Planned for Fabrik4? | Plugin | Usability | Working | In Beta1? | Description
 Yes | access | Optional | OK | Yes  | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
 Yes | birthday | Optional | OK | Yes  |  
-?  | button |   |   |   | Does not work in Fabrik 3.10?? 
+Yes | button | Optional  | OK  |   | 
 Yes | calc | Popular | OK | Yes  | working: code, placeholders, ajax calc
 Yes | captcha | Optional | OK | Yes  | BS5 Updated. Didn't check working, but should be ok.
 Yes | cascadingdropdown | Popular | OK | Yes | Working as dropdown, checkboxes, radios and autocomplete.
@@ -102,7 +102,7 @@ Yes | notification | Optional |   |   |  
 Yes | paginate | Optional |   |   |  
   | paypal |   |   |   |  
 Yes | php | Popular | OK | Yes  | (onLoad, onBefore) working with default settings
-Yes | receipt | Optional |   |   |  
+Yes | receipt | Optional | OK  |   |  
 Yes | redirect | Required  | OK | Yes  | Seems to work OK. 
   | rest |   |   |   |  
   | salesforce |   |   |   |  
