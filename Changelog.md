@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-01-09 [Issue #600](https://github.com/joomlahenk/fabrik/issues/600) Button element missing  
 2023-01-05 [Issue #609](https://github.com/joomlahenk/fabrik/issues/609) List module "Show intro" setting   
 2023-01-05 [Issue #606](https://github.com/joomlahenk/fabrik/issues/606) Remove hardcoded bootstrap list template and improve div template (BS5 styling, HTML ids)   
 2023-01-05 [Issue #607](https://github.com/joomlahenk/fabrik/issues/607) Trim whitespace from group column widths  
