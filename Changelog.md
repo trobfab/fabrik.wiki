@@ -1,5 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-01-12 Fix calc element (Ajax-update if code contains \\)  
+2023-01-12 Fix Enhanced Dropdown  
 2023-01-09 [Issue #600](https://github.com/joomlahenk/fabrik/issues/600) Button element missing  
 2023-01-08 [Issue #603](https://github.com/joomlahenk/fabrik/issues/603) 2 column PDF output broken  
 2023-01-05 [Issue #609](https://github.com/joomlahenk/fabrik/issues/609) List module "Show intro" setting   
