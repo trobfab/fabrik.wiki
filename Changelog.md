@@ -1,6 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
-2023-01-12 [Forum #53592](http://fabrikar.com/forums/index.php?threads/user-plugin-is-not-rendering-name-or-user-id.53592/) User elelemnt not rendering name or ID on new records, ID soes not store  
+2023-01-12 [Forum #53592](http://fabrikar.com/forums/index.php?threads/user-plugin-is-not-rendering-name-or-user-id.53592/) User elelemnt not rendering name or ID on new records, ID does not store  
 2023-01-12 Fix calc element (Ajax-update if code contains \\)  
 2023-01-12 Fix Enhanced Dropdown  
 2023-01-09 [Issue #600](https://github.com/joomlahenk/fabrik/issues/600) Button element missing  
