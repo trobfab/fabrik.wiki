@@ -51,4 +51,4 @@ You need to use Casiopeia or any other compatible template for J!4.x.
 If you created custom views in components/views/list, components/views/form or components/views/details, these may no longer work on Fabrik4.x.
 You need to update you custom views according to the default bootstrap.  
 
-If you have overrides (e.g. in JROOT/templates/your-template/html/layouts/com_fabrik/ or JROOT/templates/your-template/html/com_fabrik/) you must update/adapt these files, too.
+If you have overrides (e.g. in JROOT/templates/your-template/html/layouts/com_fabrik/ or JROOT/templates/your-template/html/com_fabrik/, maybe if you added Fabrik-Joomla-alt-layouts for Bootstrap3 templates) you must remove/update/adapt these files, too.
