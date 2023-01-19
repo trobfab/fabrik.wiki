@@ -4,6 +4,11 @@ Windows: https://www.how2shout.com/how-to/install-grunt-windows-10-8-7.html (I h
 
 Ubuntu: https://www.tutorialspoint.com/how-to-install-grunt-on-ubuntu
 
+You will also need two addition grunt addons. The following installs them on linux type systems, the equivalent method for windows is described in the windows grunt install link above.
+
+`$ npm install --save-dev load-grunt-tasks
+$ npm install --save-dev load-grunt-configs`
+
 Once it is installed you can run grunt from the command line in the root directory of your local fabrik repo. Before you run Grunt however make sure the branch you are on has no outstanding changes that have not been committed. The grunt process modifies your repo files with the release number etc which would normally be checked in as part of the release. As we are not ready to make a release you will want to drop al those changes rather than check them in.
 
 Grunt reads the file Gruntfile.js which is in the root directory of the repo. This is the workhorse of the process. Gruntfile.js reads in 2 configuration files located in fabrik_build. 
