@@ -5,10 +5,10 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 2023-01-12 Fix calc element (Ajax-update if code contains \\)  
 2023-01-12 Fix Enhanced Dropdown  
 2023-01-09 [Issue #600](https://github.com/joomlahenk/fabrik/issues/600) Button element missing  
-2023-01-08 [Issue #603](https://github.com/joomlahenk/fabrik/issues/603) 2 column PDF output broken  
+2023-01-08 [Issue #603](https://github.com/joomlahenk/fabrik/issues/603) 2 column PDF output broken; (edit) Fix incorrect end-of-group handling  
 2023-01-05 [Issue #609](https://github.com/joomlahenk/fabrik/issues/609) List module "Show intro" setting   
 2023-01-05 [Issue #606](https://github.com/joomlahenk/fabrik/issues/606) Remove hardcoded bootstrap list template and improve div template (BS5 styling, HTML ids)   
-2023-01-05 [Issue #607](https://github.com/joomlahenk/fabrik/issues/607) Trim whitespace from group column widths  
+2023-01-05 [Issue #607](https://github.com/joomlahenk/fabrik/issues/607) Trim whitespace from group column widths; (edit)Don't count hidden fields in multi-col groups  
 2022-12-24 [Issue #528](https://github.com/joomlahenk/fabrik/issues/528) Delete not working in row if list actions rendered as dropdown
   
 **2022-12-20 Beta4b Release**  
