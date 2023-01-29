@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-01-29 Fix Rating element      
 2023-01-17 [Forum #53604](https://fabrikar.com/forums/index.php?threads/mysqli-object-is-not-fully-initialized.53604/) Improved error message in case of failing Fabrik connection (instead of 'mysqli object is not fully initialized')   
 2023-01-12 [Forum #53592](http://fabrikar.com/forums/index.php?threads/user-plugin-is-not-rendering-name-or-user-id.53592/) User elelemnt not rendering name or ID on new records, ID does not store  
 2023-01-12 Fix calc element (Ajax-update if code contains \\)  
