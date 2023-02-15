@@ -1,5 +1,6 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-02-15 [Forum #53659](https://fabrikar.com/forums/index.php?threads/class-fabrik-helpers-juri-not-found.53659/) fix Class "Fabrik\Helpers\JURI" not found   
 2023-02-14 [Forum #53654](https://fabrikar.com/forums/index.php?threads/captcha-plugin-show-when-logged-in.53645/) handle old ReCaptcha v1 as reCaptcha (checkbox) v2   
 2023-01-29 Fix Rating element      
 2023-01-17 [Forum #53604](https://fabrikar.com/forums/index.php?threads/mysqli-object-is-not-fully-initialized.53604/) Improved error message in case of failing Fabrik connection (instead of 'mysqli object is not fully initialized')   
