@@ -1,5 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-02-16 [Forum #53660](https://fabrikar.com/forums/index.php?threads/list-buttons-rendered-as-dropdown-not-critical.53660/) Layout enhancement for listactions as dropdown  
+2023-02-16 [Forum #53665](https://fabrikar.com/forums/index.php?threads/add-row-when-exception-is-thrown-no-new-row-created-j-message-text-says-it-did.53665/) Throw error, not a system error message + false success "Record added/updated" in case of failed "store row to DB"  
 2023-02-15 [Forum #53659](https://fabrikar.com/forums/index.php?threads/class-fabrik-helpers-juri-not-found.53659/) fix Class "Fabrik\Helpers\JURI" not found   
 2023-02-14 [Forum #53654](https://fabrikar.com/forums/index.php?threads/captcha-plugin-show-when-logged-in.53645/) handle old ReCaptcha v1 as reCaptcha (checkbox) v2   
 2023-01-29 Fix Rating element      
