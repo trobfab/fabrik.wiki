@@ -8,13 +8,13 @@
 **For some element plugins a valid default value must be set.**
 
 ## **Misc**
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content | Required | OK | YES  | seems to be ok 
 ## **Cron:**
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description 
+Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description 
 -- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok | Yes  |  
   | gcalsync |   |   |   |  
@@ -25,12 +25,12 @@ Yes | email | Popular |  ok | Yes  |  
 Yes | php | Popular |  ok | Yes  |  
 ## **Element:** 
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
 -- | -- | -- | -- | -- | --
 Yes | access | Optional | OK | Yes  | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
 Yes | birthday | Optional | OK | Yes  |  
-Yes | button | Optional  | OK  |   | 
+Yes | button | Optional  | OK  |  Yes | 
 Yes | calc | Popular | OK | Yes  | 
 Yes | captcha | Optional | OK | Yes  | BS5 Updated. Didn't check working, but should be ok.
 Yes | cascadingdropdown | Popular | OK | Yes | 
@@ -60,7 +60,7 @@ Yes | notes | Optional |   |   |  
 Yes | password | Optional | OK | Yes  |  
 Yes | picklist | Optional | OK | Yes  |  
 Yes | radiobutton | Optional | OK | Yes  |  
-Yes | rating | Optional  | OK  |   |  
+Yes | rating | Optional  | OK  | Yes  |  
 Yes | sequence | Optional | OK | Yes  |  
 Yes | slider | Optional | OK | Yes  |  
   | spotify |   |   |   |  
@@ -114,7 +114,7 @@ Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
 ## **List:**
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
 -- | -- | -- | -- | -- | --
   | article |   |   |   |  
 Yes | candeleterow | Popular | OK | Yes  |  
@@ -151,7 +151,7 @@ Yes | isuniquevalue | Popular | OK | Yes  |
 Yes | notempty | Popular | OK | Yes  | 
   | openprovider |   |   |   |  
 Yes | php | Optional | OK | Yes  | 
-Yes | regex | Optional |   |   |  
+Yes | regex | Optional |   | Yes  |  
 Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
 ## **Visualization:**
