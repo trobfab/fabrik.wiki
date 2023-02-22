@@ -11,7 +11,7 @@ If you are upgrading please mention it in any issue (add the corresponding label
 
 Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4) . As long as you are J3.10+ you must make these adjustments prior to upgrading to J4.
 
-All hard coded php code (default eval, calc elements, allow date functions, eval options, eval populate etc) needs to have proper namespace use statements such as ```use Joomla\\CMS\\Factory;``` or calling it directly in you code such as ```$user = \\Joomla\\CMS\\Factory::getUser();``` There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1. 
+All hard coded php code (default eval, calc elements, allow date functions, eval options, eval populate etc) needs to have proper namespace use statements such as ```use Joomla\CMS\Factory;``` or calling it directly in you code such as ```$user = \Joomla\CMS\Factory::getUser();``` There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1. 
 
 In order to help you identify all of your forms/lists/elements etc that have php code attached to them you may find [this file](https://skurvishenterprises.com/fabrik/downloads/j4upgrade.zip) to be useful. It will print a nice report for you. I find the small component called jumi very useful for these types of things. The original developer of Jumi is long gone but [here](https://skurvishenterprises.com/fabrik/downloads/jumi.zip) is a version that runs on J3 & J4.
 
