@@ -1,4 +1,5 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
+For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 2023-02-22 [Forum #53684](https://fabrikar.com/forums/index.php?threads/double-slash-or-not-thats-the-question.53684/) revert need for double backslash in date/jdate 'getAllowedPHPDates'  
 2023-02-22 [Forum #53593](https://fabrikar.com/forums/index.php?threads/12-arguments-are-required-2-given.53593/) escape % in calc element code before logging, so sprintf in logEval won't break with' x arguments required, y given
