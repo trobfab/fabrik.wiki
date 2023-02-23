@@ -1,5 +1,9 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 
+2023-02-22 [Forum #53684](https://fabrikar.com/forums/index.php?threads/double-slash-or-not-thats-the-question.53684/) revert need for double backslash in date/jdate 'getAllowedPHPDates'  
+2023-02-22 [Forum #53593](https://fabrikar.com/forums/index.php?threads/12-arguments-are-required-2-given.53593/) escape % in calc element code before logging, so sprintf in logEval won't break with' x arguments required, y given
+   
+**2023-02-22 4.0Gamma Release**   
 2023-02-21 Removed all calls to the PHP eval function. We now create a class to wrap the code. This isolates Fabrik code from any clash with user supplied code  
 2023-02-21 [Forum #53674](https://fabrikar.com/forums/index.php?threads/textarea-wysiwyg-editor-sizing.53674/) Textarea WYSIWYG sizing   
 2023-02-19 [Forum #53660](https://fabrikar.com/forums/index.php?threads/list-buttons-rendered-as-dropdown-not-critical.53660/) [Forum #53664](https://fabrikar.com/forums/index.php?threads/fabrik-list-views-always-have-horizontal-scrollbars-when-using-ja-simpli-template.53664/) Remove autoscrolling of wide lists  
