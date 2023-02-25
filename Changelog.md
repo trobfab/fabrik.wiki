@@ -1,6 +1,7 @@
 Below is the changelog for changes to the fabrik codebase. Changes are listed in Chronological order, newest to oldest. Bolded items are major release points.  
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+**2023-02-25 4.0Gamma1 Release**
 2023-02-24 [Forum #53682](https://fabrikar.com/forums/index.php?threads/repeat-elements-in-form-add-delete-group-labels-and-sticky-labels.53682/) Repeat group button layout    
 2023-02-23 [Forum #53685](https://fabrikar.com/forums/index.php?threads/ajaxified-calc-field.53685/) Missing string initialisation in case of ajax_calc   
 2023-02-23 [Forum #53684](https://fabrikar.com/forums/index.php?threads/double-slash-or-not-thats-the-question.53684/) revert need for double backslash in date/jdate 'getAllowedPHPDates'  
