@@ -3,10 +3,11 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 **2023-02-28 4.0Gamma2 Release**  
+2023-02-27 Fix version check in thumbs element  
 2023-02-27 Update Getid3 lib   
 2023-02-27 Fix a typo in comment form plugin  
 2023-02-27 Improve error reporting on storing meta data   
-2023-02-27 New library structure    
+2023-02-27 New library structure; fix "DOMPDF not found"     
    
 **2023-02-25 4.0Gamma1 Release**  
 2023-02-24 [Forum #53682](https://fabrikar.com/forums/index.php?threads/repeat-elements-in-form-add-delete-group-labels-and-sticky-labels.53682/) Repeat group button layout    
