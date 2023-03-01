@@ -2,6 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-03-01 Fix typo in thumbs element. For updating the thumbs element see (https://fabrikar.com/forums/index.php?threads/fabrik-4-gamma2-now-available-for-download.53699/)
+   
 **2023-02-28 4.0Gamma2 Release**  
 2023-02-27 Fix version check in thumbs element  
 2023-02-27 Update Getid3 lib   
