@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-03-06 [Forum #53717](https://fabrikar.com/forums/index.php?threads/issue-with-old-menu-items-the-requested-page-cant-be-found.53717/) Catch outdated or wrong segments in router  
 2023-03-05 [Forum #53712](https://fabrikar.com/forums/index.php?threads/cdd-advanced-eval-options-code-using-data-or-formmodel.53712/) Include $data in databasejoin and CDD AdvancedEval params     
 2023-03-05 [Forum #53707](https://fabrikar.com/forums/index.php?threads/warning-undefined-variable-form.53707/) Fix $form warning in backend menu and modulde editing (and add fix for J!4.2.8)  
 2023-03-01 Fix typo in thumbs element. For updating the thumbs element see (https://fabrikar.com/forums/index.php?threads/fabrik-4-gamma2-now-available-for-download.53699/)   
