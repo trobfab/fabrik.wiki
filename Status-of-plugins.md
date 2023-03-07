@@ -122,14 +122,14 @@ Yes | caneditrow | Popular | OK | Yes  |  
 Yes | canviewrow | Popular | OK | Yes  |  
 Yes | copy | Optional | OK | Yes  |  
  ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in Fabrik 3.10 
-Yes | email | Optional | NOK|   |  Router issues
+Yes | email | Optional | OK| Yes  |  Router issue fixed
 Yes | js | Optional | OK | Yes  |  
 Yes | link | Optional | OK | Yes  |  
 Yes | listcsv | Optional |   |   |  
 Yes | lockrow | Optional | NOK | Yes | See element lockrow
 Yes | order | Optional | OK | Yes  |  
 Yes | php | Popular | OK | Yes  |  
-Yes | php_events | Popular |   |   |  
+Yes | php_events | Popular |  Yes |   |  
   | pivot |   |   |   |  
   | radius_lookup |   |   |   |  
   | radius_search |   |   |   |  
