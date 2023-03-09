@@ -2,7 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
-
+2023-03-09 [Forum #53668](https://fabrikar.com/forums/index.php?threads/list-filter-layout-for-above-date-between-element-is-offset.53668/) Improve (j)date range filter layout (BS5 and accessibility)   
 2023-03-07 Fix email list plugin   
 2023-03-06 [Forum #53711 etc](https://fabrikar.com/forums/index.php?threads/caneditrow-php-fixed-deprecated-warning-messages.53711/) Fix deprecated warnings in list can--row plugins     
 2023-03-06 Fix new lib structure in list email + form sms plugin     
