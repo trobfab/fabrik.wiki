@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-03-18 [Forum #53737](https://fabrikar.com/forums/index.php?threads/cdd-code-submission.53737/) Improve CDD error logging   
 2023-03-17 [Forum #53741](https://fabrikar.com/forums/index.php?threads/0-class-fabrikworker-not-found.53741/page-2#post-280841) Fix issue on Windows systems and J! root folder starting with a number   
 2023-03-12 [Forum #53731](https://fabrikar.com/forums/index.php?threads/list-view-uncaught-typeerror-is-not-a-function.53731/) Use explicit jQuery in blockuserinput.js   
 2023-03-09 [Forum #53668](https://fabrikar.com/forums/index.php?threads/list-filter-layout-for-above-date-between-element-is-offset.53668/) Improve (j)date range filter layout (BS5 and accessibility)   
