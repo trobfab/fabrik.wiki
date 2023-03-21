@@ -3,6 +3,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+
+2023-03-20 [Forum #53751](https://fabrikar.com/forums/index.php?threads/fabrik-creates-isue-with-login-redirect-from-login-form.53751/) Run atum overrides only on Fabrik   
 2023-03-19 Fix Deprecated: Passing null to parameter #2 ($replace)... in Worker.php on line 759   
 2023-03-19 [Forum #53749](https://fabrikar.com/forums/index.php?threads/email-to-eval-access-data.53749/) Fix eval/thisVar in several plugins   
 2023-03-18 [Forum #53743](https://fabrikar.com/forums/index.php?threads/cant-create-elements-field-default-doesnt-have-a-default-value-error.53743/) Set #_elements.default nullable also on update   
