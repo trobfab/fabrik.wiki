@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-03-27 [Forum #53748](https://fabrikar.com/forums/index.php?threads/code-submission-element-databasejoin-php-deprecation-2262.53748/) Fix dbjoin deprecated trim on NULL  
 2023-03-25 Fix cron_php eval parameters   
 2023-03-22 [Forum #53754](https://fabrikar.com/forums/index.php?threads/model-null-in-list-php_events-plugins.53754/) List php_events: add $model to eval vars   
 2023-03-22 Content plugin: fix deprecated issues, improve debug reporting   
