@@ -2,6 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-04-03 [Forum #53774](https://fabrikar.com/forums/index.php?threads/tabbed-list-layout.53774/) Fix tabbed list layout   
+
 **[2023-03-31 4.0Gamma3 Release](https://skurvishenterprises.com/index.php/fabrik-4-gamma3-release)**    
 2023-03-29 [Forum #53766](https://fabrikar.com/forums/index.php?threads/google-maps-visualisation-fatal-error-on-deactivation.53766/) Fix controller/visualizations getModel call   
 2023-03-27 [Forum #53760](https://fabrikar.com/forums/index.php?threads/deprecated-mb_strtolower-on-search.53760/) [Forum #53758](https://fabrikar.com/forums/index.php?threads/deleting-record-from-list-loading%E2%80%A6-spinner-does-not-clear-no-page-refresh.53758/) Fix deprecated null params mb_strtolower and json_decode     
