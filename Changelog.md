@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-04-13 [Forum #53793](https://fabrikar.com/forums/index.php?threads/sorting-arrows-missing.53793/) Fix list order icons      
 2023-04-08 [Forum #53780](https://fabrikar.com/forums/index.php?threads/schedules-task-error.53780/) Fix Cron "Field 'created' doesn't have a default value"   
 2023-04-03 [Forum #53774](https://fabrikar.com/forums/index.php?threads/tabbed-list-layout.53774/) Fix tabbed list layout  
 2023-03-31 Fix 'Array to string conversion in … Pdf\HeadRenderer.php on line 239' warning during backend PDF creation  
