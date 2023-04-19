@@ -4,6 +4,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 
+2023-04-19 [Forum #53809](https://fabrikar.com/forums/index.php?threads/after-update-to-joomla-4-3-0-do-not-use-the-fabrik-backend-admin.53809/) Fix missing classes/43/ for J!4.3   
 2023-04-16 [Forum #53797](https://fabrikar.com/forums/index.php?threads/grouped-list-icon-not-toggling.53806/#post-281097) Fix list group-heading collapse/expand icons  
 2023-04-13 [Forum #53793](https://fabrikar.com/forums/index.php?threads/sorting-arrows-missing.53793/) Fix list order icons      
 2023-04-08 [Forum #53780](https://fabrikar.com/forums/index.php?threads/schedules-task-error.53780/) Fix Cron "Field 'created' doesn't have a default value"   
