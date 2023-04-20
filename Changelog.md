@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-04-20 [Forum #53804](https://fabrikar.com/forums/index.php?threads/issues-with-the-enhanced-dropdowns-wip.53804/) Fix serveral enhanced dropdown etc. issues   
 2023-04-19 [Forum #53734](https://fabrikar.com/forums/index.php?threads/dropdown-element-does-not-handle-datatype-int-and-not-showing-labels.53734/) Dropdown element can handle int column for value   
 2023-04-19 [Forum #53809](https://fabrikar.com/forums/index.php?threads/after-update-to-joomla-4-3-0-do-not-use-the-fabrik-backend-admin.53809/) Fix missing classes/43/ for J!4.3   
 2023-04-16 [Forum #53797](https://fabrikar.com/forums/index.php?threads/grouped-list-icon-not-toggling.53806/#post-281097) Fix list group-heading collapse/expand icons  
