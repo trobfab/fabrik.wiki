@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-05-01 [Forum #53831](https://fabrikar.com/forums/index.php?threads/some-depricated-warnings.53831/) Deprecated warning birthday   
 2023-04-27 [Forum #53823](https://fabrikar.com/forums/index.php?threads/custom-class-helper-not-initialized.53823/) Re-add initialization of custom helpers __initStatic   
 2023-04-20 [Forum #53804](https://fabrikar.com/forums/index.php?threads/issues-with-the-enhanced-dropdowns-wip.53804/) Fix serveral enhanced dropdown etc. issues   
 2023-04-19 [Forum #53734](https://fabrikar.com/forums/index.php?threads/dropdown-element-does-not-handle-datatype-int-and-not-showing-labels.53734/) Dropdown element can handle int column for value   
