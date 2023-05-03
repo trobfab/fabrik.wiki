@@ -11,13 +11,21 @@ If you are upgrading please mention it in any issue (add the corresponding label
 
 Review the list of [Backward Compatibility Issues](https://docs.joomla.org/Potential_backward_compatibility_issues_in_Joomla_4) . As long as you are J3.10+ you must make these adjustments prior to upgrading to J4.
 
-All hard coded php code (default eval, calc elements, allow date functions, eval options, eval populate etc) needs to have proper namespace use statements such as ```use Joomla\CMS\Factory;``` or calling it directly in you code such as ```$user = \Joomla\CMS\Factory::getUser();``` There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1. 
+All hard coded php code (default eval, calc elements, allow date functions, eval options, eval populate etc) needs to have proper namespace use statements such as  
+```use Joomla\CMS\Factory;``` or calling it directly in you code such as   
+```$user = \Joomla\CMS\Factory::getUser();```  
+There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1. 
 
 In order to help you identify all of your forms/lists/elements etc that have php code attached to them you may find [this file](https://skurvishenterprises.com/fabrik/downloads/j4upgrade.zip) to be useful. It will print a nice report for you. I find the small component called jumi very useful for these types of things. The original developer of Jumi is long gone but [here](https://skurvishenterprises.com/fabrik/downloads/jumi.zip) is a version that runs on J3 & J4.
 
 Also, if you are using Factory::getDbo() in your custom php code we suggest you change that now to the following. It will eliminate a bunch of deprecated notices when you start testing your code on J4.
-
+ 
 ```$db = version_compare(\Joomla\CMS\Version::MAJOR_VERSION, "4", ">=") ? Factory::getContainer()->get('DatabaseDriver') : Factory::getDbo();```  
+If you are already on J!4 you don't need the version check, just   
+```use Joomla\CMS\Factory;``` 
+```$db = Factory::getContainer()->get('DatabaseDriver');```  
+or  
+```$db = Joomla\CMS\Factory::getContainer()->get('DatabaseDriver');```
 
 The bootstrap classes have changed for BS5, however, we have added code to transpose your existing classes, either input-xx, spanx or col-md, to the new classes on the fly so you do not need to change them prior to upgrading. Also, whenever you edit an element that has a bootstrap class associated with it, it will be updated on save to the new class.
 
