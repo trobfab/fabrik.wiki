@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-05-05 [Forum #53825](https://fabrikar.com/forums/index.php?threads/seterror-in-juser-plugin-if-email-are-disabled-in-the-main-site-config.53825/) Fix juser message if mailing is disabled   
 2023-05-04 [Forum #53837](https://fabrikar.com/forums/index.php?threads/error-log-fabrik.53837/) J!4.3 _registry notice   
 2023-05-01 [Forum #53831](https://fabrikar.com/forums/index.php?threads/some-depricated-warnings.53831/) Deprecated warning birthday   
 2023-04-27 [Forum #53823](https://fabrikar.com/forums/index.php?threads/custom-class-helper-not-initialized.53823/) Re-add initialization of custom helpers __initStatic   
