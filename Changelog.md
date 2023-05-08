@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-05-08 [Forum #53846](https://fabrikar.com/forums/index.php?threads/php-validation-condition-does-not-work-on-elements-value.53846/) validation_rule.php: add $data to Php::Eval vars   
 2023-05-08 [Forum #53845](https://fabrikar.com/forums/index.php?threads/more-deprecated-warnings.53845/) Deprecated in facetedlinks   
 2023-05-07 [Forum #53841](https://fabrikar.com/forums/index.php?threads/solved-incorrect-integer-value-on-csv-import.53841/) Set "empty"=null and force int and dec values to numeric to avoid 'Store row failed: Incorrect integer value: '' for column...'   
 2023-05-07 [Forum #53842](https://fabrikar.com/forums/index.php?threads/condition-fails-on-email-form-plugin.53842/) plugin.php: add formModel to condition Php::Eval  
