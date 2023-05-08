@@ -18,7 +18,7 @@ Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
 -- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok | Yes  |  
   | gcalsync |   |   |   |  
-  | geocode |   |   |   |  
+  | geocode |   |  ok |   |  
   | gmail |   |   |   |  
   | importcsv |   |   |   |  
   | notification |   |   |   |  
