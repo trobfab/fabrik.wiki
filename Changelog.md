@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-05-10 [Forum #53844](https://fabrikar.com/forums/index.php?threads/import-list-csv-frontend.53844/) Force loading #_fabrik_lists from J!DB on frontend import   
 2023-05-09 Fix Php::Eval params for list listcsv plugin (undefined method PlgFabrik_ListListcsv::getFormModel); Fix auto_detect_line_endings is deprecated   
 2023-05-08 [Forum #53846](https://fabrikar.com/forums/index.php?threads/php-validation-condition-does-not-work-on-elements-value.53846/) validation_rule.php: add $data to Php::Eval vars   
 2023-05-08 [Forum #53845](https://fabrikar.com/forums/index.php?threads/more-deprecated-warnings.53845/) Deprecated in facetedlinks   
