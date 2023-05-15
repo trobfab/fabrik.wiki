@@ -2,7 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
-
+2023-05-15 [Forum #53854](https://fabrikar.com/forums/index.php?threads/update_col-list-plugin.53854/) update_col.php: more Php:eval vars ($update)   
 2023-05-13 [Forum #53851](https://fabrikar.com/forums/index.php?threads/js-error-on-radiobuttons-rendered-as-buttons-grouped.53851/) Fix JS error "undefined (reading '_getSubElements')"   
 2023-05-13 [Forum #53852](https://fabrikar.com/forums/index.php?threads/unwanted-list-heading-buttons-when-hide-checkbox-selected.53852/) Improve list action heading display   
 2023-05-11 [Forum #53736](https://fabrikar.com/forums/index.php?threads/end-of-row-not-properly-set-for-repeat-row-with-multi-colomns.53736/) Fix multi col repeat groups   
