@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-05-26 [Forum #53872](https://fabrikar.com/forums/index.php?threads/joined-repeatable-list-form-calc-problems.53872),[Forum #53819](https://fabrikar.com/forums/index.php?threads/ajax-calc-in-repeated-group.53819) Fix calc and CDD elements in repeat groups   
 2023-05-24 [Forum #53870](https://fabrikar.com/forums/index.php?threads/weird-behaviour-of-some-databasejoin-elements-in-back-end.53870/) Fix tooltip showing parent/child ids in element listing   
 2023-05-18 [Forum #53855](https://fabrikar.com/forums/index.php?threads/small-css-trick.53855/) Fix alert image position in ajax validation error message    
 2023-05-15 [Forum #53854](https://fabrikar.com/forums/index.php?threads/update_col-list-plugin.53854/) update_col.php: more Php:eval vars ($update)   
