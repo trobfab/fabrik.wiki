@@ -2,7 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
-**[2023-03-31 4.0Delta Release](https://skurvishenterprises.com/index.php/fabrik-4-delta-release)**  
+**[2023-03-31 4.0 Delta Release](https://skurvishenterprises.com/index.php/fabrik-4-delta-release)**  
 2023-06-01 Fixed library version numbers
 2023-06-01 Include the Cron geocode plugin  
 2023-06-01 Revised sql update files to ensure they run on install  
