@@ -2,6 +2,9 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-06-01 Revised sql update files to ensure they run on install  
+2023-06-01 Installation library warnings  
+2023-06-01 [Forum #53856](http://fabrikar.com/forums/index.php?threads/list-pdf-error.53856/#post-281401) mPdf NullLogger error  
 2023-05-31 [Forum #53870](https://fabrikar.com/forums/index.php?threads/weird-behaviour-of-some-databasejoin-elements-in-back-end.53870/) Fix HTML chars in dropdown lists   
 2023-05-31 [Forum #53876](https://fabrikar.com/forums/index.php?threads/in-a-form-php-plugin-elementid-elementmodel-getid-does-not-work-anymore.53876/) Add formModel and elementModel to php-eval in form php plugin (onElementCanView,onElementCanUse,onElementContainerClass)   
 2023-05-26 [Forum #53872](https://fabrikar.com/forums/index.php?threads/joined-repeatable-list-form-calc-problems.53872),[Forum #53819](https://fabrikar.com/forums/index.php?threads/ajax-calc-in-repeated-group.53819) Fix calc and CDD elements in repeat groups   
