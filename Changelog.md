@@ -5,7 +5,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 2023-06-05 Added formData to the php validation plugin  
 2023-06-05 Fixed deprecated null param in image.php   
 2023-06-04 Added the picklist element with BS5 markup  
-2023-06-03 [Forum #53889](https://fabrikar.com/forums/index.php?threads/solved-buttons-in-dropdown-element-in-delta-f4.53889)Missing buttons in dropdown element admin  
+2023-06-03 [Forum #53889](https://fabrikar.com/forums/index.php?threads/solved-buttons-in-dropdown-element-in-delta-f4.53889) Missing buttons in dropdown element admin  
 2023-06-03 Missing $db declaration in uninstall script  
   
 
