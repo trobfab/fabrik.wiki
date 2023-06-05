@@ -8,24 +8,24 @@
 **For some element plugins a valid default value must be set.**
 
 ## **Misc**
-Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version | Description
 -- | -- | -- | -- | -- | --
   | community |   |   |   |  
 Yes | content | Required | OK | YES  | seems to be ok 
 ## **Cron:**
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description 
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version | Description 
 -- | -- | -- | -- | -- | --
 Yes | email | Popular |  ok | Yes  |  
   | gcalsync |   |   |   |  
-  | geocode |   |  ok |   |  
+  | geocode |   |  ok | Yes  |  
   | gmail |   |   |   |  
-  | importcsv |   |   |   |  
-  | notification |   |   |   |  
+  | importcsv |   |  ? | Yes  |  
+  | notification |   |   ?| Yes  |  
 Yes | php | Popular |  ok | Yes  |  
 ## **Element:** 
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version | Description
 -- | -- | -- | -- | -- | --
 Yes | access | Optional | OK | Yes  | 
 No  | attending |   |   |   | JS console errors. Does not work in Fabrik 3.10. 
@@ -36,7 +36,7 @@ Yes | captcha | Optional | OK | Yes  | BS5 Updated. Didn't check working, but s
 Yes | cascadingdropdown | Popular | OK | Yes | 
 Yes | checkbox | Popular | OK | Yes  |  
 Yes | colourpicker | Optional | OK |  Yes |  
-No  | count |   |   |   |  
+No  | count |   |?   |  yes |  
 Yes | databasejoin | Popular | OK | Yes  | 
 Yes | date | Popular | OK | Yes  | 
 Yes | digsig | Optional | OK | Yes  |  
@@ -56,7 +56,7 @@ Yes | jdate | Required | OK | Yes  |
 Yes | jsperiodical | Optional |   |   |  
 Yes | link | Optional | OK | Yes  |  
 Yes | lockrow | Optional | NOK | Yes | Working, but user is unable to unlock  
-Yes | notes | Optional |   |   |  
+Yes | notes | Optional | ?  |  yes |  
 Yes | password | Optional | OK | Yes  |  
 Yes | picklist | Optional | OK | Yes  |  
 Yes | radiobutton | Optional | OK | Yes  |  
@@ -74,10 +74,10 @@ Yes | total | Optional | OK | Yes  |  
 Yes | user | Optional | OK | Yes  |   
 Yes | usergroup | Optional | OK | Yes  |  
 Yes | viewlevel | Optional | OK | Yes  |  
-Yes | yesno | Popular | OK | Yes  | I is now a basic BS5 yes/no toggler. 
+Yes | yesno | Popular | OK | Yes  | It is now a basic BS5 yes/no toggler. 
   | youtube |   |   |   |  
 ## **Form:**
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
 -- | -- | -- | -- | -- | --
   | alphauserpoints |   |   |   |  
   | article |   |   |   |  
@@ -85,7 +85,7 @@ Yes | autofill | Popular | OK | Yes  | Working, but keeps asking for confirmatio
   | clone |   |   |   |  
 Yes | comment | Optional | OK | Yes  |  Tested for "Local commenting" only, other "Comment types" may be outdated
 No  | confirmation |   |   |   | Re-edit does not work in Fabrik 3.10
-Yes | consent | Optional |   |   |  
+Yes | consent | Optional |  ? |  yes |  
 Yes | email | Optional | OK | Yes  |  
   | exif |   |   |   |  
   | ftp |   |   |   |  
@@ -93,13 +93,13 @@ Yes | email | Optional | OK | Yes  |  
   | joompush |   |   |   |  
 Yes | juser | Optional | OK | Yes  |  
   | kunena |   |   |   |  
-Yes | limit | Optional |   |   |  
-Yes | log | Optional |   |   |  
+Yes | limit | Optional |   | yes  |  
+Yes | log | Optional |   |  yes |  
   | logs |   |   |   |  
   | mailchimp |   |   |   |  
   | mailgun |   |   |   |  
-Yes | notification | Optional |   |   |  
-Yes | paginate | Optional |   |   |  
+Yes | notification | Optional |  ? |  yes |  
+Yes | paginate | Optional |  ? |  yes |  
   | paypal |   |   |   |  
 Yes | php | Popular | OK | Yes  | 
 Yes | receipt | Optional | OK  |   |  
@@ -114,7 +114,7 @@ Yes | upsert | Optional |   |   |  
   | zoom |   |   |   |  
 ## **List:**
 
-Planned for Fabrik4? | Plugin | Usability | Working | In Gamma? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
 -- | -- | -- | -- | -- | --
   | article |   |   |   |  
 Yes | candeleterow | Popular | OK | Yes  |  
@@ -125,7 +125,7 @@ Yes | copy | Optional | OK | Yes  |  
 Yes | email | Optional | OK| Yes  |  Router issue fixed
 Yes | js | Optional | OK | Yes  |  
 Yes | link | Optional | OK | Yes  |  
-Yes | listcsv | Optional |   |   |  
+Yes | listcsv | Optional |  ok | yes  |  
 Yes | lockrow | Optional | NOK | Yes | See element lockrow
 Yes | order | Optional | OK | Yes  |  
 Yes | php | Popular | OK | Yes  |  
@@ -136,7 +136,7 @@ Yes | php_events | Popular |  Yes |   |  
 Yes | update_col | Optional | OK | Yes  | 
   | webservice |   |   |   |  
 ## **Validationrule:**
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
 -- | -- | -- | -- | -- | --
   | akismet |   |   |   |  
 Yes | areuniquevalues | Popular | OK | Yes  |  
@@ -155,10 +155,10 @@ Yes | regex | Optional |   | Yes  |  
 Yes | specialchars | Optional |   |   |  
 Yes | userexists | Optional |   |   |  
 ## **Visualization:**
-Planned for Fabrik4? | Plugin | Usability | Working | In Beta? | Description
+Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
 -- | -- | -- | -- | -- | --
   | approvals |   |   |   |  
-  | calendar |   |   |   |  Deprecated in Fabrik 3.10
+no  | calendar |   |   |   |  Deprecated in Fabrik 3.10
   | chart |   |   |   |  
   | coverflow |   |   |   |  
 Yes | fullcalendar | Optional | OK | Yes  |  maybe some styling missing
