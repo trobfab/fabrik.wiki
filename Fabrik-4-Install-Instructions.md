@@ -2,22 +2,16 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 **Please note**, at this time the only means for installing Fabrik 4 or for upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. J! update is not available.
 
-Instructions updated for **4.0Gamma3**  
+Instructions updated for **4.0Delta**     
    
 ## Download   
-**You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-gamma3-release). 
+**You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-delta-release). 
 Then install via Joomla! Installer.  
 
 Please note, this package is in excess of 60MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M.
   
 ## Prerequisites   
-PHP8.1 and J!4.2.   
-If you are already on J!4.3 see (https://fabrikar.com/forums/index.php?threads/joomla-4-3-and-fabrik-4-gamma3.53810/)   
-
-## Notes on 4.0Gamma3:  
-Installing this package may result in 2-3 warnings on missing xml files. These warnings can be safely ignored. They are a result of a change to the library folder structure.
-
-The library names and versions are not yet fixed, but this won't disturb running Fabrik.  
+PHP8.1 and J!4.2.     
 
 Please check your database structure (System/Maintainace/Database), especially if your site is a J!3/F3 upgrade.  
 
