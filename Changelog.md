@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-06-19 Fixed getting the BS Tab for element JS, the markup changed with BS5  
 2023-06-12 [Forum #53893](https://fabrikar.com/forums/index.php?threads/pdf-problem-j4-3-f4d-php-8-1.53893/) Add Itemid to PDF links to avoid pagination/filter issues with multiple menu items calling the same list.    
 2023-06-05 Added formData to the php validation plugin  
 2023-06-05 Fixed deprecated null param in image.php   
