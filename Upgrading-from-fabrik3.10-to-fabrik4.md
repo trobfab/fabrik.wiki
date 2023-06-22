@@ -61,3 +61,16 @@ You need to update you custom views according to the default bootstrap.
 If you have overrides (e.g. in JROOT/templates/your-template/html/layouts/com_fabrik/ or JROOT/templates/your-template/html/com_fabrik/, maybe if you added Fabrik-Joomla-alt-layouts for Bootstrap3 templates) you must remove/update/adapt these files, too.
 
 If you have Google keys (Googlemap, Captcha) check if they are supporting the recent versions (e.g. old ReCaptcha keys won't do if you select reCaptcha invisible).  
+
+## Code examples   
+
+$db = Joomla\CMS\Factory::getContainer()->get('DatabaseDriver');   
+    
+$user = \Joomla\CMS\Factory::getUser();  
+    
+$message = Joomla\CMS\Language\Text::_('some text or language string');   
+
+$app = Joomla\CMS\Factory::getApplication();   
+$app->enqueueMessage($message,'notice');   
+$app->redirect(Joomla\CMS\Router\Route::_($myurl));  
+
