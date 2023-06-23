@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-06-23 list.php: add BS5 class for condensed table   
 2023-06-22 [Forum #53921](https://fabrikar.com/forums/index.php?threads/decimal-fields.53921/) Fixed store empty int/decimal values as NULL even if number format is enabled   
 2023-06-22 [Forum #53923](https://fabrikar.com/forums/index.php?threads/importing-csv-file-fails.53923/) Fixed create list via CSV import + deprecated trim param warning   
 2023-06-21 Fixed form autofill.js (Cannot read properties of undefined (reading 'element') li 204)  
