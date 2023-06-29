@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-06-29 [Forum #53921](https://fabrikar.com/forums/index.php?threads/decimal-fields.53921) Fixed: force to float only after unnumberFormat a formatted int/decimal field   
 2023-06-26 Add article form plugin  
 2023-06-23 Save the form groups even if we do not record the form data in the database  
 2023-06-23 list.php: add BS5 class for condensed table   
