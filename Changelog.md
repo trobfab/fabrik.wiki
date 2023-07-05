@@ -2,6 +2,9 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-07-05 [Forum #53947](https://fabrikar.com/forums/index.php?threads/deprecated-mb_strtolower-on-search.53947/ ) listfilter.php: fix deprecated null in strtolower   
+2023-07-04 Some layout fixes in fabrik-element-field-form.php and form-php-plugin  
+2023-07-02 [Forum #53943](https://fabrikar.com/forums/index.php?threads/solved-fabrik-content-plugin-elements-not-working.53943/) Fixed content plugin "You are trying to embed an element..." error   
 2023-06-29 [Forum #53921](https://fabrikar.com/forums/index.php?threads/decimal-fields.53921) Fixed: force to float only after unnumberFormat a formatted int/decimal field   
 2023-06-26 Add article form plugin  
 2023-06-23 Save the form groups even if we do not record the form data in the database  
