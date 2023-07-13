@@ -73,4 +73,5 @@ $message = Joomla\CMS\Language\Text::_('some text or language string');
 $app = Joomla\CMS\Factory::getApplication();   
 $app->enqueueMessage($message,'notice');   
 $app->redirect(Joomla\CMS\Router\Route::_($myurl));  
+$app->getInput()->get('myparam',...);
 
