@@ -2,6 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-07-14 [Forum #53964](https://fabrikar.com/forums/index.php?threads/error-after-update-to-4-delta.53964/) Fix missing variables in list php eval    
+2023-07-05 Set the doctype to partial for the list selection modal.   
 2023-07-05 [Forum #53947](https://fabrikar.com/forums/index.php?threads/deprecated-mb_strtolower-on-search.53947/ ) listfilter.php: fix deprecated null in strtolower   
 2023-07-04 Some layout fixes in fabrik-element-field-form.php and form-php-plugin  
 2023-07-02 [Forum #53943](https://fabrikar.com/forums/index.php?threads/solved-fabrik-content-plugin-elements-not-working.53943/) Fixed content plugin "You are trying to embed an element..." error   
