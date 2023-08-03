@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-08-03 [Forum #53997](https://fabrikar.com/forums/index.php?threads/list-pagination-controls-colours.53997/) Remove Fabrik pagination link styling conflicting with Cassipeia/Atum  
 2023-07-27 [Forum #53976](https://fabrikar.com/forums/index.php?threads/jdate-element-nulls-out-in-database-when-saved-from-an-edit-form-if-read-only.53976/) Fix non-editable jdate overriding existing date with NULL   
 2023-07-27 [Forum #53981](https://fabrikar.com/forums/index.php?threads/buggy-form-plugins.53981/) Fix typos in log and notices form plugin  
 2023-07-17 [Forum #53966](https://fabrikar.com/forums/index.php?threads/fabrik-search-plugin.53966/) route.php not existing in J!4, not necessary for "old" com_search-j4-adapted   
