@@ -2,6 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-08-04 Several deprecated fixes   
+2023-08-04 [Forum #53880](https://fabrikar.com/forums/index.php?threads/missing-file-components-com_fabrik-libs-mediabox-advanced-loading-light-gif.53880/) Copy loading-light.gif   
 2023-08-04 [Forum #54000](https://fabrikar.com/forums/index.php?threads/comment-plugin-local-commenting-not-working.54000) Fix comment table definition (timestamp needs default current_timestamp()), fix deprecated trim on null   
 2023-08-03 [Forum #53997](https://fabrikar.com/forums/index.php?threads/list-pagination-controls-colours.53997/) Remove Fabrik pagination link styling conflicting with Cassipeia/Atum  
 2023-07-27 [Forum #53976](https://fabrikar.com/forums/index.php?threads/jdate-element-nulls-out-in-database-when-saved-from-an-edit-form-if-read-only.53976/) Fix non-editable jdate overriding existing date with NULL   
