@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-08-09 [Forum #54030](https://fabrikar.com/forums/index.php?threads/add-option-in-frontend-breaks-the-column-layout-in-form.54030/) Use BS5 class text-end for repeat-group buttons in bootstrap and bootstrap_tabs   
 2023-08-04 Several deprecated fixes   
 2023-08-04 [Forum #53880](https://fabrikar.com/forums/index.php?threads/missing-file-components-com_fabrik-libs-mediabox-advanced-loading-light-gif.53880/) Copy loading-light.gif   
 2023-08-04 [Forum #54000](https://fabrikar.com/forums/index.php?threads/comment-plugin-local-commenting-not-working.54000) Fix comment table definition (timestamp needs default current_timestamp()), fix deprecated trim on null   
