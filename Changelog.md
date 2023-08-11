@@ -2,6 +2,9 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+
+2023-08-11 [Forum #53988](https://fabrikar.com/forums/index.php?threads/how-to-circumvent-the-fullcalendar-label-issue.53988), [Forum #53761](
+https://fabrikar.com/forums/index.php?threads/label-element-for-fullcalendar-vis.53761) fullcalendar.php: show label of a dbjoin "title" element, not value   
 2023-08-11 [Forum #53974](https://fabrikar.com/forums/index.php?threads/joomla4-fabrik4-php-validation-setmessage-call-to-undefined-method-error.53974) php validation: enable access to ->setMessage()  
 2023-08-11 form.js: Fix inject groupAdd icon position in repeat group table layout    
 2023-08-11 Improve quickicon AdminModule layout   
