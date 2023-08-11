@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-08-11 form.js: Fix inject groupAdd icon position in repeat group table layout    
 2023-08-11 Improve quickicon AdminModule layout   
 2023-08-11 OldDate: If alwaysToday and element is readonly show last stored value (like in list view an F3)   
 2023-08-11 [Forum #53994](https://fabrikar.com/forums/index.php?threads/databasejoin-element-add-option-in-front-end-causing-problems.53994/), [Forum #53983](https://fabrikar.com/forums/index.php?threads/solved-databasejoin-frontend-select-fails-to-insert-the-value-when-render-as-set-to-auto-complete.53983/) Fix dbjoin frontend add and select issues for dropdown, auto-complete, radio   
