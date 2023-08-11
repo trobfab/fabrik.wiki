@@ -10,6 +10,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 2023-08-10 Improve Advanced search layout, don't display a value field if element is "please select", fix spinning loader for 'please select'  
 2023-08-09 [Forum #54030](https://fabrikar.com/forums/index.php?threads/add-option-in-frontend-breaks-the-column-layout-in-form.54030/) Use BS5 class text-end for repeat-group buttons in bootstrap and bootstrap_tabs   
 2023-08-04 Several deprecated fixes   
+2023-08-04 [Forum #53960](https://fabrikar.com/forums/index.php?threads/fabrik-visualization-slideshow-resolved.53960/#post-282098) mootools-core.js: catch undefined parameter in computePosition  
 2023-08-04 [Forum #53880](https://fabrikar.com/forums/index.php?threads/missing-file-components-com_fabrik-libs-mediabox-advanced-loading-light-gif.53880/) Copy loading-light.gif   
 2023-08-04 [Forum #54000](https://fabrikar.com/forums/index.php?threads/comment-plugin-local-commenting-not-working.54000) Fix comment table definition (timestamp needs default current_timestamp()), fix deprecated trim on null   
 2023-08-03 [Forum #53997](https://fabrikar.com/forums/index.php?threads/list-pagination-controls-colours.53997/) Remove Fabrik pagination link styling conflicting with Cassipeia/Atum  
