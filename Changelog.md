@@ -2,6 +2,11 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-08-11 Improve quickicon AdminModule layout   
+2023-08-11 OldDate: If alwaysToday and element is readonly show last stored value (like in list view an F3)   
+2023-08-11 [Forum #53994](https://fabrikar.com/forums/index.php?threads/databasejoin-element-add-option-in-front-end-causing-problems.53994/), [Forum #53983](https://fabrikar.com/forums/index.php?threads/solved-databasejoin-frontend-select-fails-to-insert-the-value-when-render-as-set-to-auto-complete.53983/) Fix dbjoin frontend add and select issues for dropdown, auto-complete, radio   
+2023-08-10 Fix jdate filter BS5  
+2023-08-10 Improve Advanced search layout, don't display a value field if element is "please select", fix spinning loader for 'please select'  
 2023-08-09 [Forum #54030](https://fabrikar.com/forums/index.php?threads/add-option-in-frontend-breaks-the-column-layout-in-form.54030/) Use BS5 class text-end for repeat-group buttons in bootstrap and bootstrap_tabs   
 2023-08-04 Several deprecated fixes   
 2023-08-04 [Forum #53880](https://fabrikar.com/forums/index.php?threads/missing-file-components-com_fabrik-libs-mediabox-advanced-loading-light-gif.53880/) Copy loading-light.gif   
