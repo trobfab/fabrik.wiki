@@ -3,6 +3,9 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+
+2023-08-13 Fix usergroups showing values in list view   
+2023-08-12 Fix error if storing empty birthday with "Save empty as Null"=no   
 2023-08-11 [Forum #53988](https://fabrikar.com/forums/index.php?threads/how-to-circumvent-the-fullcalendar-label-issue.53988), [Forum #53761](
 https://fabrikar.com/forums/index.php?threads/label-element-for-fullcalendar-vis.53761) fullcalendar.php: show label of a dbjoin "title" element, not value   
 2023-08-11 [Forum #53974](https://fabrikar.com/forums/index.php?threads/joomla4-fabrik4-php-validation-setmessage-call-to-undefined-method-error.53974) php validation: enable access to ->setMessage()  
