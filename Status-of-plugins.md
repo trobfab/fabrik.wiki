@@ -80,7 +80,7 @@ Yes | yesno | Popular | OK | Yes  | It is now a basic BS5 yes/no toggler. 
 Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
 -- | -- | -- | -- | -- | --
   | alphauserpoints |   |   |   |  
-  | article |   |   |   |  
+  | article |   | OK | YES |  
 Yes | autofill | Popular | OK | Yes  | Working, but keeps asking for confirmation when set to yes, same as in Fabrik 3.10. 
   | clone |   |   |   |  
 Yes | comment | Optional | OK | Yes  |  Tested for "Local commenting" only, other "Comment types" may be outdated
@@ -110,7 +110,7 @@ Yes | redirect | Required  | OK | Yes  |  
   | stripe |   |   |   |  
   | subscriptions |   |   |   |  
   | twitter |   |   |   |  
-Yes | upsert | Optional |   |   |  
+Yes | upsert | Optional | OK | YES |  
   | zoom |   |   |   |  
 ## **List:**
 
@@ -152,7 +152,7 @@ Yes | notempty | Popular | OK | Yes  |
   | openprovider |   |   |   |  
 Yes | php | Optional | OK | Yes  | 
 Yes | regex | Optional |   | Yes  |  
-Yes | specialchars | Optional |   |   |  
+Yes | specialchars | Optional | OK | YES |  
 Yes | userexists | Optional |   |   |  
 ## **Visualization:**
 Planned for Fabrik4? | Plugin | Usability | Working | In latest version? | Description
