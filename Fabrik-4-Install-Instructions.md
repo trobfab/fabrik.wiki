@@ -2,13 +2,13 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 **Please note**, at this time the only means for installing Fabrik 4 or for upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. J! update is not available.
 
-Instructions updated for **4.0Delta**     
+Instructions updated for **4.0 Epsilon**     
    
 ## Download   
-**You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-delta-release). 
+**You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release). 
 Then install via Joomla! Installer.  
 
-Please note, this package is in excess of 60MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M.
+Please note, this package is in excess of 60MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M. If you cannot upload a file that large you can unzip it on your local computer and ftp the individual packages to your J! site and install from folder.
   
 ## Prerequisites   
 PHP8.1 and J!4.2.     
@@ -18,8 +18,7 @@ Please check your database structure (System/Maintainace/Database), especially i
 ## General notes:   
 Remember, these releases are not official Fabrik 4 production releases. We make no guarantees that they will work completely in your specific case. Please test on a test copy of your site before installing on a production site. If you find any errors please post them in the bugs section of this forum and we will do our best to try and fix them.
 
-We are ready for testing a J!3 upgrade to J!4.  
-See [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade. **There are important prerequisites documented in this article so please review thoroughly prior to attempting an upgrade.** 
+If yo are upgrading from F3 please see [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade. **There are important prerequisites documented in this article so please review thoroughly prior to attempting an upgrade.** 
 
 For general hints on custom PHP code in J!4/Fabrik4 see also [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/trobfab/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4).  
 
