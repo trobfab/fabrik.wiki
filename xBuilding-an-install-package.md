@@ -1,1 +1,0 @@
-Please use the latest download version.
