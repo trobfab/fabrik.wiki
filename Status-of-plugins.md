@@ -121,7 +121,7 @@ Yes | candeleterow | Popular | OK | Yes  |  
 Yes | caneditrow | Popular | OK | Yes  |  
 Yes | canviewrow | Popular | OK | Yes  |  
 Yes | copy | Optional | OK | Yes  |  
- ? | download |   | NOK |   | If PDF=yes downloads a zip file with empty PDF's, same as in Fabrik 3.10 
+ ? | download |   | NOK |  yes | If PDF=yes downloads a zip file with empty PDF's, same as in Fabrik 3.10 
 Yes | email | Optional | OK| Yes  |  Router issue fixed
 Yes | js | Optional | OK | Yes  |  
 Yes | link | Optional | OK | Yes  |  
@@ -167,7 +167,7 @@ Yes | fullcalendar | Optional | OK | Yes  |  maybe some styling missing
 Yes  | googlemap | Optional | OK | Yes  |  
   | media |   |   |   |  
   | nvd3_chart |   |   |   |  
-  | slideshow |   |   |   |  
+  | slideshow |   |   | yes  |  
   | timeline |   |   |   |  
 
 
