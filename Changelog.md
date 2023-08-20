@@ -5,6 +5,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 **[2023-08-15 4.0 Epsilon Release](https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release)**  
 2023-08-14 PHP8.2 Support for MPDF  
+2023-08-13 Fix list "Group by" not storing selected element   
 2023-08-13 Fix usergroups showing values in list view   
 2023-08-12 Added the form articles and upsert plugins, added the specialchars validation plugin  
 2023-08-12 Fix error if storing empty birthday with "Save empty as Null"=no   
