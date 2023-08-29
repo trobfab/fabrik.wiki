@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-08-29  [Forum #54072](https://fabrikar.com/forums/index.php?threads/epsilon-birthday-plugin-fails-to-store.54072/) Fix birthday element not storing since Epsilon   
 2023-08-23  [Forum #54050](https://fabrikar.com/forums/index.php?threads/unable-to-display-user-form-for-edit.54050/#post-282679) log form: fix Date() call     
 2023-08-20  [Forum #54026](https://fabrikar.com/forums/index.php?threads/unable-to-create-admin-list-module.54026/#post-282588) content plugin, load frontend language file also in backend   
 
