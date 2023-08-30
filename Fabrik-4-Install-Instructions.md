@@ -6,7 +6,10 @@ Instructions updated for **4.0 Epsilon**
    
 ## Download   
 **You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release). 
-Then install via Joomla! Installer.  
+Then install via Joomla! Installer. 
+   
+**After** installing Epsilon please make sure to install the birthday element fix.   
+https://fabrikar.com/forums/index.php?threads/fabrik-4-epsilon-birthday-element-fix.54074/ 
 
 Please note, this package is in excess of 60MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M. If you cannot upload a file that large you can unzip it on your local computer and ftp the individual packages to your J! site and install from folder.
   
