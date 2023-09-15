@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-09-15 <https://fabrikar.com/forums/index.php?threads/drag-and-drop-button-image-on-sortable-repeatable-group.54094/> Fix form repeat group order icon   
 2023-09-10 Fix list email plugin addressbook multiselect (old F3 issue)   
 2023-09-02 Variable names in usergroup element   
 2023-08-29 **Epsilon patch!!** [Forum #54072](https://fabrikar.com/forums/index.php?threads/epsilon-birthday-plugin-fails-to-store.54072/) Fix birthday element not storing since Epsilon; **please install [plugin-birthday-2023-08-29.zip](https://fabrikar.com/forums/index.php?attachments/plugin-birthday-2023-08-29-zip.20889/&temp_hash=d942d418f403927ee3673b8194ea036a) to fix it**   
