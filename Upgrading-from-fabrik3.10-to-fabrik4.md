@@ -34,7 +34,7 @@ The bootstrap classes have changed for BS5, however, we have added code to trans
 1. Use a copy of your live site for testing. Make sure to open and re-save your Fabrik connection in your test site copy.
 1. In J!3 go to extensions -> manage -> search for fabrik -> (make sure you selected 'All' in the limit box on the right) and disable all.
 1. Before you can upgrade J!3 to J!4 you must be at the most current version of J!3, so upgrade J!3 if you need to.
-1. The folder structure of libraries/fabrik will change, i.e. Fabrik 4 will delete and rebuild the tree. If you have any custom files in this tree make sure to have a copy so you can add them again after the update. **You must do this also for libraries/fabrik/fabrik/Helpers/Custom.php** (if you created this 'Fabrik' file)**     
+1. The folder structure of libraries/fabrik will change, i.e. Fabrik 4 will delete and rebuild the tree. If you have any custom files in this tree make sure to have a copy so you can add them again after the update. **You must do this also for libraries/fabrik/fabrik/Helpers/Custom.php** (if you created this 'Fabrik' file)     
 1. Upgrade to J!4: Change to joomla next. The compatibility check will find fabrik issues (mostly plugins), upgrade anyway. 
 1. Live update: J!3 will be upgraded to J!4. After upgrade J!4 reports database warnings and errors. These will be repaired when fabrik4 is installed.
 1. Install Fabrik4 from the install package. Do not attempt to upgrade Fabrik via the J! updater. This will take some time.
