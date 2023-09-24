@@ -4,6 +4,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 
+2023-09-24 Slider element: fix background class for value in form    
 2023-09-21 <https://fabrikar.com/forums/index.php?threads/auto-complete-filter-type-on-user-element-doesnt-work.54088/> Fixed   
 2023-09-15 <https://fabrikar.com/forums/index.php?threads/drag-and-drop-button-image-on-sortable-repeatable-group.54094/> Fix form repeat group order icon   
 2023-09-10 Fix list email plugin addressbook multiselect (old F3 issue)   
