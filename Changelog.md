@@ -14,7 +14,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 2023-08-20  [Forum #54026](https://fabrikar.com/forums/index.php?threads/unable-to-create-admin-list-module.54026/#post-282588) content plugin, load frontend language file also in backend   
 
    
-**[2023-08-15 4.0 Epsilon Release](https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release)**  
+**[2023-08-15 4.0 Epsilon Release](https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release) (After installing Epsilon please install the birthday plugin fix** [plugin-birthday-2023-08-29.zip](https://fabrikar.com/forums/index.php?attachments/plugin-birthday-2023-08-29-zip.20889/))  
 2023-08-14 PHP8.2 Support for MPDF  
 2023-08-13 Fix list "Group by" not storing selected element   
 2023-08-13 Fix usergroups showing values in list view   
