@@ -4,10 +4,10 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 2023-10-04 [Forum #54108](https://fabrikar.com/forums/index.php?threads/adding-aws-library-to-fabrik-4-epsilon.54108) Added AWS to the vendor libraries.  
-2023-10-02 <https://fabrikar.com/forums/index.php?threads/fileupload-element-fatal-error.54119/> Fix count error after deleting ajax-max-1 file   
+2023-10-02 [Forum #54119](https://fabrikar.com/forums/index.php?threads/fileupload-element-fatal-error.54119) Fix count error after deleting ajax-max-1 file   
 2023-09-24 Slider element: fix background class for value in form    
-2023-09-21 <https://fabrikar.com/forums/index.php?threads/auto-complete-filter-type-on-user-element-doesnt-work.54088/> Fixed   
-2023-09-15 <https://fabrikar.com/forums/index.php?threads/drag-and-drop-button-image-on-sortable-repeatable-group.54094/> Fix form repeat group order icon   
+2023-09-21 [Forum #54108](https://fabrikar.com/forums/index.php?threads/auto-complete-filter-type-on-user-element-doesnt-work.54088) Fixed   
+2023-09-15 [Forum #54094](https://fabrikar.com/forums/index.php?threads/drag-and-drop-button-image-on-sortable-repeatable-group.54094) Fix form repeat group order icon   
 2023-09-10 Fix list email plugin addressbook multiselect (old F3 issue)   
 2023-09-02 Variable names in usergroup element   
 2023-08-29 **Epsilon patch!!** [Forum #54072](https://fabrikar.com/forums/index.php?threads/epsilon-birthday-plugin-fails-to-store.54072/) Fix birthday element not storing since Epsilon; **please install [plugin-birthday-2023-08-29.zip](https://fabrikar.com/forums/index.php?attachments/plugin-birthday-2023-08-29-zip.20889/&temp_hash=d942d418f403927ee3673b8194ea036a) to fix it**   
