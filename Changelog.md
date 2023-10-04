@@ -3,7 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
-2023-10-04 <https://fabrikar.com/forums/index.php?threads/adding-aws-library-to-fabrik-4-epsilon.54108/> Added AWS to the vendor libraries.  
+2023-10-04 [Forum #54108](https://fabrikar.com/forums/index.php?threads/adding-aws-library-to-fabrik-4-epsilon.54108) Added AWS to the vendor libraries.  
 2023-10-02 <https://fabrikar.com/forums/index.php?threads/fileupload-element-fatal-error.54119/> Fix count error after deleting ajax-max-1 file   
 2023-09-24 Slider element: fix background class for value in form    
 2023-09-21 <https://fabrikar.com/forums/index.php?threads/auto-complete-filter-type-on-user-element-doesnt-work.54088/> Fixed   
