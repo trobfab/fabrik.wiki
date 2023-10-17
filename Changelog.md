@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
+2023-10-17 [Forum #54106](https://fabrikar.com/forums/index.php?threads/list-and-form-list-in-backend-loose-the-order-set.54106) Fixed the ordering sticky for lists, forms, etc in the admin  
 2023-10-13 [Forum #54118](https://fabrikar.com/forums/index.php?threads/user-input-blocked-on-form-list-load.54118) Block user input only on the action buttons.  
 2023-10-04 [Forum #54108](https://fabrikar.com/forums/index.php?threads/adding-aws-library-to-fabrik-4-epsilon.54108) Added AWS to the vendor libraries.  
 2023-10-02 [Forum #54119](https://fabrikar.com/forums/index.php?threads/fileupload-element-fatal-error.54119) Fix count error after deleting ajax-max-1 file   
