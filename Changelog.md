@@ -3,7 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
 
-**[2023-10-17 Fabrik 4.0 Zeta Release]  
+**[2023-10-?? Pending Fabrik 4.0 Zeta Release]  
 2023-10-19 Workaround for J!4.4.0 issue which breaks the time picker if 24h enabled (always show week numbers)   
 2023-10-17 [Forum #54132](https://fabrikar.com/forums/index.php?threads/jdate-plugin-when-using-local-time.54132/) Fix jdate applying timezone to store as local.  
 2023-10-17 [Forum #54134](https://fabrikar.com/forums/index.php?threads/timestamp-element-update-on-edit-no.54134) Fix timestamp update on edit logic.  
