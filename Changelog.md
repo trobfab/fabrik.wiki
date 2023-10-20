@@ -4,6 +4,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 **[2023-10-?? Pending Fabrik 4.0 Zeta Release]  
+2023-10-20 Fix Admin modules  
 2023-10-20 Add admin groups order default   
 2023-10-19 [Forum #54144](https://fabrikar.com/forums/index.php?threads/email-form-plugin-attachment-part-eval-tooltip-not-aligned-with-real.54144) Add $this->data and $formModal to the call to attachments eval.  
 2023-10-19 Workaround for J!4.4.0 issue which breaks the time picker if 24h enabled (always show week numbers)   
