@@ -4,6 +4,10 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 **[2023-10-?? Pending Fabrik 4.0 Zeta Release]  
+2023-10-20 [Forum #54143](https://fabrikar.com/forums/index.php?threads/repeatable-group-issue-once-adding-a-row.54143/) Fix usergroup list view   
+2023-10-21 Don't apply default values in existing records (e.g. empty dates)   
+2023-10-21 Fix bootstrap_tabs BS5 selectors  
+2023-10-20 Allow installation on Joomla 5   
 2023-10-20 Fix Admin modules  
 2023-10-20 Add admin groups order default   
 2023-10-19 [Forum #54144](https://fabrikar.com/forums/index.php?threads/email-form-plugin-attachment-part-eval-tooltip-not-aligned-with-real.54144) Add $this->data and $formModal to the call to attachments eval.  
