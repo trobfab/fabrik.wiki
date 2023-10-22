@@ -4,6 +4,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 **[2023-10-22 Fabrik 4.0 Zeta Release](https://skurvishenterprises.com/index.php/fabrik-4-zeta-release)**  
+2023-10-22 [Forum #54149](https://fabrikar.com/forums/index.php?threads/form-apply-button-directs-to-site-main-template-instead-of-cassiopeia.54149/) Fix missing Itemid on Apply     
 2023-10-22 [Forum #54097](https://fabrikar.com/forums/index.php?threads/fileupload-delete-button-not-working-if-form-layout-is-bootstrap_tabs.54097/) Fileupload delete in bootstrap_tabs   
 2023-10-21 [Forum #54143](https://fabrikar.com/forums/index.php?threads/repeatable-group-issue-once-adding-a-row.54143/) Fix usergroup list view   
 2023-10-21 Don't apply default values in existing records (e.g. empty dates)   
