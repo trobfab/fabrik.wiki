@@ -2,16 +2,13 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 
 **Please note**, at this time the only means for installing Fabrik 4 or for upgrading Fabrik, from F3 to F4 or from an earlier release of F4, is through a package install. J! update is not available.
 
-Instructions updated for **4.0 Epsilon**     
+Instructions updated for **4.0 Zeta**     
    
 ## Download   
-**You can download the current install package here** (https://skurvishenterprises.com/index.php/fabrik-4-epsilon-release). 
+**You can download the current install package [here](https://skurvishenterprises.com/index.php/fabrik-4-zeta-release). 
 Then install via Joomla! Installer. 
    
-**After** installing Epsilon please make sure to install the **birthday element fix**.   
-https://fabrikar.com/forums/index.php?threads/fabrik-4-epsilon-birthday-element-fix.54074/ 
-
-Please note, this package is in excess of 60MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M. If you cannot upload a file that large you can unzip it on your local computer and ftp the individual packages to your J! site and install from folder.
+Please note, this package is close to 70MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M. If you cannot upload a file that large you can unzip it on your local computer and ftp the individual packages to your J! site and install from folder.
   
 ## Prerequisites   
 PHP8.1 and J!4.2.     
@@ -31,7 +28,5 @@ Please report any issues, errors, bugs, etc. in the [Fabrik 4 forum] (https://fa
 For general questions and help please use (https://fabrikar.com/forums/index.php?forums/community-help-users-helping-users.108/)
 
 Not all plugins have been tested. Those that have and appear to be working are included in the install package. Please review the detailed plugin status here: [Plugin Status](https://github.com/joomlahenk/fabrik/wiki/Status-of-plugins)
-
-Once we have created a fix for your issue you can test it following the instructions [here.](https://github.com/joomlahenk/fabrik/wiki/Testing-a-fix)
 
 Good luck, and once again thank you for helping the Fabrik project.
