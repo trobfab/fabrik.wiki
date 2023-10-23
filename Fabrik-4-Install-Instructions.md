@@ -24,8 +24,8 @@ For general hints on custom PHP code in J!4/Fabrik4 see also [Upgrading-from-fab
 
 Front end testing templates were Cassiopeia and to a lesser extent Helix Ultimate. Admin testing template on Atum. At this time we do not want to get into any issues with other templates. 
 
-Please report any issues, errors, bugs, etc. in the [Fabrik 4 forum] (https://fabrikar.com/forums/index.php?forums/bugs-issues-suggestions.107/)
-For general questions and help please use (https://fabrikar.com/forums/index.php?forums/community-help-users-helping-users.108/)
+Please report any issues, errors, bugs, etc. in the [Fabrik 4 forum](https://fabrikar.com/forums/index.php?forums/bugs-issues-suggestions.107/)
+For general questions and help please use [help](https://fabrikar.com/forums/index.php?forums/community-help-users-helping-users.108/)
 
 Not all plugins have been tested. Those that have and appear to be working are included in the install package. Please review the detailed plugin status here: [Plugin Status](https://github.com/joomlahenk/fabrik/wiki/Status-of-plugins)
 
