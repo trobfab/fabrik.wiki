@@ -18,7 +18,7 @@ Please check your database structure (System/Maintainace/Database), especially i
 ## General notes:   
 Remember, these releases are not official Fabrik 4 production releases. We make no guarantees that they will work completely in your specific case. Please test on a test copy of your site before installing on a production site. If you find any errors please post them in the bugs section of this forum and we will do our best to try and fix them.
 
-If yo are upgrading from F3 please see [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade. **There are important prerequisites documented in this article so please review thoroughly prior to attempting an upgrade.** 
+If you are upgrading from F3 please see [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/joomlahenk/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4) on how to do the upgrade. **There are important prerequisites documented in this article so please review thoroughly prior to attempting an upgrade.** 
 
 For general hints on custom PHP code in J!4/Fabrik4 see also [Upgrading-from-fabrik3.10-to-fabrik4](https://github.com/trobfab/fabrik/wiki/Upgrading-from-fabrik3.10-to-fabrik4).  
 
