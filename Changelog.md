@@ -3,6 +3,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
    
+2023-11-01 [Forum #54169](https://fabrikar.com/forums/index.php?threads/update-col-plugins-has-issues-with-date.54169/) update_col.php: fix issue with elements with Range filter   
 2023-11-01 [Forum #54156](https://fabrikar.com/forums/index.php?threads/imagick-lib-does-not-work-with-f4.54156/) fix duplicate HTMLHelper call for Imagick   
    
 **[2023-10-22 4.0 Zeta Release](https://skurvishenterprises.com/index.php/fabrik-4-zeta-release)**  
