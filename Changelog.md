@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-11-11 [Forum #54175](https://fabrikar.com/forums/index.php?threads/deprecated-htmlspecialchars-passing-null-to-parameter-1-string-of-type-string-is-deprecated.54175/) Fix deprecated warnings in Field, InternalId & Jdate element plugins  
 2023-11-10 [Forum #54186](https://fabrikar.com/forums/index.php?threads/missing-js-folder-in-site-components-com_fabrik.54186/) Add com_fabrik/js folder for custom JS   
  2023-11-06 [Forum #53833](https://fabrikar.com/forums/index.php?threads/error-after-upgrading-to-fabrik4-gamma3.53833/) Expose the data array to the eval functions of databasejoin element  
 2023-11-05 [Forum #54179](https://fabrikar.com/forums/index.php?threads/thumbs-not-working-on-detail-view-j-4-4-0-fabrik-4-0-zeta.54179/) Fix thumbs element details view   
