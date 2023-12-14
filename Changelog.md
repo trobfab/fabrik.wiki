@@ -2,9 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
-2023-12-14 [Forum #54132](https://fabrikar.com/forums/index.php?threads/jdate-plugin-when-using-local-time.54132/) Catch "j" format in jdate (not working in form view)      
-2023-12-13 [Forum #54244](https://fabrikar.com/forums/index.php?threads/problem-with-generating-pdfs-in-joomla-5.54244/) Fix deprecated J! function call in Pdf (breaking in J!5)   
-2023-11-22 [Forum #54204](https://fabrikar.com/forums/index.php?threads/advanced-search-does-not-work-with-fabrik-4-0-zeta-and-joomla-5.54204) Fix deprecated J! function call in Partial (breaking in J!5)   
+2023-12-14 [Forum #54132](https://fabrikar.com/forums/index.php?threads/jdate-plugin-when-using-local-time.54132/) Catch "j" format in jdate (not working in form view)         
+2023-11-22 [Forum #54204](https://fabrikar.com/forums/index.php?threads/advanced-search-does-not-work-with-fabrik-4-0-zeta-and-joomla-5.54204) Fix deprecated J! function calls in Partial/Pdf (breaking in J!5)   
 2023-11-14 Fix (again) Add Group icon for repeat groups with table layout and min=0   
 2023-11-11 [Forum #54175](https://fabrikar.com/forums/index.php?threads/deprecated-htmlspecialchars-passing-null-to-parameter-1-string-of-type-string-is-deprecated.54175/) Fix deprecated warnings in Field, InternalId & Jdate element plugins  
 2023-11-10 [Forum #54186](https://fabrikar.com/forums/index.php?threads/missing-js-folder-in-site-components-com_fabrik.54186/) Add com_fabrik/js folder for custom JS   
