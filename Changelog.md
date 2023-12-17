@@ -2,6 +2,7 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2023-12-17 [Forum #54148](https://fabrikar.com/forums/index.php?threads/cant-delete-record-in-list-view-div-template.54248/) Fix item-Id setting in fabrik-bootstrap-grid.php (div template)   
 2023-12-14 [Forum #54132](https://fabrikar.com/forums/index.php?threads/jdate-plugin-when-using-local-time.54132/) Catch "j" format in jdate (not working in form view)         
 2023-11-22 [Forum #54204](https://fabrikar.com/forums/index.php?threads/advanced-search-does-not-work-with-fabrik-4-0-zeta-and-joomla-5.54204) Fix deprecated J! function calls in Partial/Pdf (breaking in J!5)   
 2023-11-14 Fix (again) Add Group icon for repeat groups with table layout and min=0   
