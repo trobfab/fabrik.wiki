@@ -5,7 +5,7 @@ Hello and welcome. We thank you for helping make Fabrik work for all of us.
 Instructions updated for **4.0 Zeta**     
    
 ## Download   
-**You can download the current install package [here](https://skurvishenterprises.com/index.php/fabrik-4-zeta-release). 
+**You can download the current install package [here](https://fabrikar.com/downloads). 
 Then install via Joomla! Installer. 
    
 Please note, this package is close to 70MB so you will need to ensure your php_max_upload size is sufficient. See [this stackoverflow posting](https://stackoverflow.com/questions/42731188/php-change-max-file-size-upload) for how to do this. We recommend setting the size to 128M. If you cannot upload a file that large you can unzip it on your local computer and ftp the individual packages to your J! site and install from folder.
