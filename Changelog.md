@@ -2,6 +2,8 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+2024-01-19 [Forum #54260](https://fabrikar.com/forums/index.php?threads/pdf-with-filter-over-field.54260) Fix "filter under headings" showing up in PDF   
+2024-01-19 [Forum #54253](https://fabrikar.com/forums/index.php?threads/smart-search-indexing-fails.54253) Skip content plugin in smart search indexer context   
 2024-01-01 [Forum #54271](https://fabrikar.com/forums/index.php?threads/untranslated-language-string.54271/) Fix language translations in form limit plugin  
 2023-12-17 [Forum #54148](https://fabrikar.com/forums/index.php?threads/cant-delete-record-in-list-view-div-template.54248/) Fix item-Id setting in fabrik-bootstrap-grid.php (div template)   
 2023-12-14 [Forum #54132](https://fabrikar.com/forums/index.php?threads/jdate-plugin-when-using-local-time.54132/) Catch "j" format in jdate (not working in form view)         
