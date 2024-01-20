@@ -2,6 +2,9 @@ Below is the changelog for changes to the fabrik codebase. Changes are listed in
 
 For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcements](https://fabrikar.com/forums/index.php?forums/announcements.106/)
 
+
+2024-01-20 [Forum #54303](https://fabrikar.com/forums/index.php?threads/sequence-element-problem.54303/) Store default NOW() for date_created in sequence element   
+2024-01-20 [Forum #54300](https://fabrikar.com/forums/index.php?threads/how-to-get-groupid.54300/) Add groupModel to form php eval variables   
 2024-01-19 [Forum #54260](https://fabrikar.com/forums/index.php?threads/pdf-with-filter-over-field.54260) Fix "filter under headings" showing up in PDF   
 2024-01-19 [Forum #54253](https://fabrikar.com/forums/index.php?threads/smart-search-indexing-fails.54253) Skip content plugin in smart search indexer context   
 2024-01-01 [Forum #54271](https://fabrikar.com/forums/index.php?threads/untranslated-language-string.54271/) Fix language translations in form limit plugin  
