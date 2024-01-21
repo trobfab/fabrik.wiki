@@ -4,6 +4,7 @@ For the status of the latest release etc. see [Fabrik 4 for Joomla4.2+ Announcem
 
 
 
+2024-01-21 Improve Fabrik Home: show version and useful links   
 2024-01-21 [Forum #54304](https://fabrikar.com/forums/index.php?threads/consent-form-plugin-missing-raw.54304/) Consent: use raw userID (thx lcollong)   
 2024-01-20 [Forum #54303](https://fabrikar.com/forums/index.php?threads/sequence-element-problem.54303/) Store default NOW() for date_created in sequence element   
 2024-01-20 [Forum #54300](https://fabrikar.com/forums/index.php?threads/how-to-get-groupid.54300/) Add groupModel to form php eval variables   
