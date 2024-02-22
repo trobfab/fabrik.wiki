@@ -16,7 +16,7 @@ All hard coded php code (default eval, calc elements, allow date functions, eval
 ```$user = \Joomla\CMS\Factory::getUser();```  
 There is no guarantee any of the J prefixed classnames will work. Placing use statements in eval'ed code has been tested on php 8.1. 
 
-In order to help you identify all of your forms/lists/elements etc that have php code attached to them you may find [this file](https://skurvishenterprises.com/fabrik/downloads/j4upgrade.zip) to be useful. It will print a nice report for you. I find the small component called jumi very useful for these types of things. The original developer of Jumi is long gone but [here](https://skurvishenterprises.com/fabrik/downloads/jumi.zip) is a version that runs on J3 & J4.
+In order to help you identify all of your forms/lists/elements etc that have php code attached to them you may find [this file](https://skurvishenterprises.com/index.php/ourproducts) to be useful. It will print a nice report for you. I find the small component called jumi very useful for these types of things. The original developer of Jumi is long gone but [here](https://skurvishenterprises.com/index.php/ourproducts) is a version that runs on J3 & J4.
 
 Also, if you are using Factory::getDbo() in your custom php code we suggest you change that now to the following. It will eliminate a bunch of deprecated notices when you start testing your code on J4.
  
